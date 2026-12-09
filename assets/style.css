@@ -413,3 +413,9 @@ footer nav a{color:var(--ink);font-weight:700;text-decoration:none}
 .shop.paused{filter:grayscale(.55);opacity:.85;cursor:default}.shop.paused:hover{transform:none}.shop.paused .open{color:var(--ink-soft)}
 @media (max-width:900px){.shops{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:700px){.shops{grid-template-columns:1fr}}
+.style-h{margin:4px 0 10px;font-size:16px;font-weight:800;color:var(--navy)}
+.styles.main{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+.styles.main .style .code{font-size:16px}
+.style-sub{margin-top:18px}
+.style-sub .styles{margin-top:12px}
+@media (max-width:520px){.styles.main{grid-template-columns:repeat(2,1fr);gap:10px}}
