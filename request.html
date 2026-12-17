@@ -176,7 +176,7 @@
     <div>
       <span class="rq-tag">REQUEST</span>
       <h1>キャラのリクエスト</h1>
-      <p>作ってほしいキャラを教えてください。<br>作れたら、ヤフオクに出品します♪</p>
+      <p>制作をご希望のキャラをお知らせください。<br>制作できた場合は、ヤフオクに出品します。</p>
     </div>
     <img src="assets/img/sayo_hello.webp" alt="看板娘のさよ" width="720" height="1020">
   </section>
@@ -196,34 +196,34 @@
     </div>
     <div class="fld two">
       <div>
-        <label for="f-style">絵柄<span class="free">なくてOK</span></label>
+        <label for="f-style">絵柄<span class="free">任意</span></label>
         <input id="f-style" type="text" placeholder="例）wa（現代アニメ）" autocomplete="off">
         <small><a href="index.html#style" target="_blank" rel="noopener">絵柄の見本を見る</a></small>
       </div>
       <div>
         <label for="f-shop">出品してほしいお店</label>
         <select id="f-shop"><option selected>ねこねこショップ（メイン館）</option><option>アンティークshop</option><option>ねっぴおーろ</option><option>ぐるなっしゅ</option></select>
-        <small>迷ったら、メイン館のままでOK</small>
+        <small>指定がなければメイン館に出品します</small>
       </div>
     </div>
     <div class="fld">
-      <label for="f-hope">衣装・ポーズ・質問など<span class="free">なくてOK</span></label>
+      <label for="f-hope">衣装・ポーズ・質問など<span class="free">任意</span></label>
       <textarea id="f-hope" rows="3" placeholder="例）水着で ／ 簡単なポーズで"></textarea>
     </div>
     <div class="fld">
-      <label for="f-mail">お返事がほしい人は、メールアドレス<span class="free">なくてOK</span></label>
+      <label for="f-mail">返信をご希望の場合のメールアドレス<span class="free">任意</span></label>
       <input id="f-mail" type="email" placeholder="example@mail.com" autocomplete="email" inputmode="email">
-      <small>作れるかどうか・出品したときに、お知らせします。<br>※ お返事は、メルマガに登録してくれた人だけにお送りします（下のチェックを入れてください）</small>
-      <label class="chk" id="chk-wrap"><input id="f-mm" type="checkbox" checked><span>メルマガにも登録する<small>お得なキャンペーンが届きます（いつでも止められます）<br>※ ケータイのアドレスだと、迷惑メールに入ることがあります</small></span></label>
+      <small>制作の可否と、出品時にお知らせします。<br>※ ご返信はメルマガ登録者様のみとなります（下のチェックを入れてください）</small>
+      <label class="chk" id="chk-wrap"><input id="f-mm" type="checkbox" checked><span>メルマガにも登録する<small>お得なキャンペーン情報が届きます（いつでも停止できます）<br>※ 携帯キャリアのアドレスは、迷惑メールに分類される場合があります</small></span></label>
     </div>
 
     <div class="rq-note">
       <b>ご注意</b>
       <ul>
         <li>性器の見える画像は作れません</li>
-        <li>ポーズは、簡単なものだけです</li>
-        <li>複雑なポーズや、こみいったご注文は、お受けできません</li>
-        <li>続けて何件もリクエストを送るのは、おひかえください</li>
+        <li>ポーズは簡単なものに限ります</li>
+        <li>複雑なポーズ・ご注文はお受けできません</li>
+        <li>連続してのリクエストはお控えください</li>
         <li>制作できないキャラ・ポーズもあります</li>
       </ul>
     </div>
@@ -235,13 +235,13 @@
   <section class="rq-card rq-done" id="done" hidden>
     <img src="assets/img/sayo_angel.webp" alt="" width="720" height="1020">
     <div>
-      <h2>リクエストありがとう！</h2>
-      <p>作れたら、<b>1週間以内</b>に、選んだお店で出品します。</p>
-      <p class="love">出品後、落札していただけると幸いです。</p>
-      <p class="mm" id="mm-msg" hidden>メルマガのご登録も受け付けました。確認のメールが届きます。届かないときは、「迷惑メール」フォルダもご確認ください。</p>
+      <h2>リクエストを受け付けました</h2>
+      <p>制作できた場合は、<b>1週間以内</b>に、ご指定の店舗で出品します。</p>
+      <p class="love">出品後、ご落札いただけると幸いです。</p>
+      <p class="mm" id="mm-msg" hidden>メルマガのご登録も受け付けました。確認のメールが届きます。届かない場合は、「迷惑メール」フォルダもご確認ください。</p>
       <div class="rq-btns">
-        <a class="btn" href="list.html">キャラ一覧へもどる</a>
-        <a class="btn sky" href="request.html">もう1人リクエストする</a>
+        <a class="btn" href="list.html">キャラ一覧へ戻る</a>
+        <a class="btn sky" href="request.html">別のキャラをリクエストする</a>
       </div>
     </div>
   </section>
@@ -253,7 +253,7 @@
   <div class="wrap">
     <div class="flogo"><svg viewBox="0 0 300 64" role="img" aria-label="ねこねこショップ☆"><use href="#logo-bar"/></svg></div>
     <nav><a href="index.html">お知らせ</a><a href="index.html#rank">ランク</a><a href="index.html#campaign">おまとめ特典</a><a href="index.html#qa">Q&amp;A</a><a href="list.html">制作可能キャラ</a></nav>
-    <p>ブックマークしておくと便利です ☆<br>成人向けの作品を含みます。</p>
+    <p>ブックマークしておくと便利です。<br>成人向けの作品を含みます。</p>
   </div>
 </footer>
 
@@ -284,9 +284,9 @@
     e.preventDefault();
     var miss = ['f-char', 'f-work', 'f-name'].filter(function (id) { return !$(id).value.trim(); });
     miss.forEach(function (id) { $(id).classList.add('bad'); });
-    if (miss.length) { err.textContent = '「必須」のところを入れてね'; $(miss[0]).focus(); return; }
+    if (miss.length) { err.textContent = '「必須」の項目をご入力ください'; $(miss[0]).focus(); return; }
     var m = mail.value.trim();
-    if (m && !EMAIL.test(m)) { mail.classList.add('bad'); err.textContent = 'メールアドレスの形を確かめてね'; mail.focus(); return; }
+    if (m && !EMAIL.test(m)) { mail.classList.add('bad'); err.textContent = 'メールアドレスの形式をご確認ください'; mail.focus(); return; }
     var join = !!m && mm.checked, label = send.querySelector('span');
     send.disabled = true; label.textContent = '送っています…';
     var jobs = [post(REQ, {
@@ -304,7 +304,7 @@
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }).catch(function () {
       send.disabled = false; label.textContent = 'リクエストを送る';
-      err.textContent = 'うまく送れませんでした。通信を確かめて、もう一度押してください。';
+      err.textContent = '送信できませんでした。通信状況をご確認のうえ、もう一度お試しください。';
     });
   });
 })();
