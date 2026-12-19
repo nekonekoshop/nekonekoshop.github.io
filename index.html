@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800&family=Mochiy+Pop+One&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=20261218c">
+<link rel="stylesheet" href="assets/style.css?v=20261220">
 </head>
 <body>
 
@@ -303,8 +303,28 @@
     </div>
     <div class="notebox">
       <p>★ <b>1,199円と1,200円で、ランクが変わります</b>（1,199円まではB、1,200円からA）</p>
-      <p>★ SSの「最高画質」は、通常より大幅に時間をかけて（<b>約6.5倍</b>）丁寧に印刷します</p>
+      <p>★ SSの「最高画質」は、通常より大幅に時間をかけて（<b>約8倍</b>）丁寧に印刷します</p>
       <p class="muted">※ 数値は目安です。商品により多少異なります。</p>
+    </div>
+    <div class="card quality" id="quality">
+      <h3>ランクによる画質の違い</h3>
+      <p>違いは「<b>データの細かさ</b>」「<b>印刷の設定</b>」「<b>用紙</b>」の3つです。</p>
+      <h4><i>1</i>データの細かさ（瞳の光を約60倍に拡大）</h4>
+      <div class="q-row three">
+        <figure class="q-fig q-b"><img src="assets/img/q_data_b.webp" alt="B の拡大イメージ" loading="lazy"><span class="q-tag">B</span><figcaption><b>大きなブロック状</b>約212万画素</figcaption></figure>
+        <figure class="q-fig q-a"><img src="assets/img/q_data_as.webp" alt="A・S の拡大イメージ" loading="lazy"><span class="q-tag">A・S</span><figcaption><b>ふちがギザギザ</b>約3,400万画素</figcaption></figure>
+        <figure class="q-fig q-ss"><img src="assets/img/q_data_ss.webp" alt="SS の拡大イメージ" loading="lazy"><span class="q-tag">SS</span><figcaption><b>ふちまでなめらか</b>約1億3,600万画素</figcaption></figure>
+      </div>
+      <h4><i>2</i>印刷の設定（同じ瞳を印刷したイメージ）</h4>
+      <div class="q-row two">
+        <figure class="q-fig q-a"><img src="assets/img/q_print_std.webp" alt="B〜S の拡大イメージ" loading="lazy"><span class="q-tag">B〜S</span><figcaption><b>標準の設定</b>インクの粒が見え、ふちがわずかに粗くなります</figcaption></figure>
+        <figure class="q-fig q-ss"><img src="assets/img/q_print_ss.webp" alt="SS の拡大イメージ" loading="lazy"><span class="q-tag">SS</span><figcaption><b>最高画質の設定</b>粒が見えないほど緻密で、ふちまでなめらかです</figcaption></figure>
+      </div>
+      <h4><i>3</i>用紙（S・SSは写真用紙クリスピア）</h4>
+      <div class="q-paper"><img src="assets/img/q_paper.webp" alt="瞳の拡大" loading="lazy">
+        <ul><li><b>高光沢</b>：写真のようなツヤで、髪や瞳が映えます</li><li><b>発色</b>：色の表現範囲が広く、黒が引き締まります</li><li><b>7層構造</b>：色の安定性に優れた、エプソンの最高峰の写真用紙です</li></ul>
+      </div>
+      <p class="muted">※ 拡大画像は違いを分かりやすくしたイメージです。実際の見え方は商品により異なります。</p>
     </div>
   </div>
 </section>
@@ -648,7 +668,7 @@
 
       <div class="qa-group" data-cat="rank"><h3><span>ランク・印刷</span></h3>
         <details class="qa"><summary><span class="q">Q</span>BランクとAランクの違いは？</summary><div class="ans"><span class="a">A</span><div><p>Aランクは、画像を4倍に拡大して高画質化しています。解像度は約1224×1736px → 約4896×6944px、データ容量は 約2.6MB → 約13MB になります。詳しくは<a href="#rank">ランクと料金</a>をご覧ください。</p></div></div></details>
-        <details class="qa"><summary><span class="q">Q</span>SSランクの印刷にはどれくらい時間がかかりますか？</summary><div class="ans"><span class="a">A</span><div><p>通常ランクの約6.5倍の時間をかけて印刷しています。</p></div></div></details>
+        <details class="qa"><summary><span class="q">Q</span>SSランクの印刷にはどれくらい時間がかかりますか？</summary><div class="ans"><span class="a">A</span><div><p>通常ランクの約8倍の時間をかけて印刷しています。</p></div></div></details>
         <details class="qa"><summary><span class="q">Q</span>ランクを下げる（ダウングレード）ことはできますか？</summary><div class="ans"><span class="a">A</span><div><p>取引メッセージをいただければ対応します（A→B、S→A または B）。金額は変わりません。ご了承ください。</p></div></div></details>
         <details class="qa"><summary><span class="q">Q</span>枠ありで印刷できますか？</summary><div class="ans"><span class="a">A</span><div><p>はい。落札したあとに <code class="msg">枠あり</code> とメッセージをお送りください。いくつも落札したときは、ほしい商品の番号だけ書いてください。</p></div></div></details>
         <details class="qa"><summary><span class="q">Q</span>印刷物の代わりにデータで受け取れますか？</summary><div class="ans"><span class="a">A</span><div><p>Aランク以上は、印刷物の代わりにPNGデータでお渡しできます。送料（230円）は変更できないため、通常どおりかかります。詳しくは<a href="#data">データで受けとる</a>をご覧ください。</p></div></div></details>
