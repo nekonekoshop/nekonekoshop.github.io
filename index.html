@@ -1,9 +1,6 @@
-<!doctype html>
-<html lang="ja">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<!-- Google tag (gtag.js) -->
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<script>/* 昔のリンク（#qa など）は、くわしい案内へ送る */(function(){var h=location.hash.slice(1);if(h&&!/^(top|sayo|shops|rank|voice|campaign|mail|help)$/.test(h))location.replace('guide.html'+location.search+'#'+h)})();</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-HG3246N7RH"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -11,18 +8,68 @@
   gtag('js', new Date());
   gtag('config', 'G-HG3246N7RH');
 </script>
-<title>ねこねこショップ☆ お知らせ</title>
-<meta name="description" content="ねこねこショップ☆（ヤフオク）のお知らせ。品質ランク・おまとめ特典・発送・画風・Q&Aをまとめています。">
-<meta name="theme-color" content="#ffb3d1">
-<meta name="robots" content="noindex">
+<title>ねこねこショップ☆ 推しを、A4ポスターで。</title>
+<meta name="description" content="ねこねこショップ☆（ヤフオク）の案内ページ。絵柄・ランク・おまとめ特典・メルマガ登録をまとめています。">
+<meta name="theme-color" content="#211d4d">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800&family=Mochiy+Pop+One&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=20261220d">
-</head>
-<body>
-
+<style>
+:root{--navy:#211d4d;--pink:#ff5f9e;--pinkd:#c81e66;--sun:#ffd23f;--sky:#7fd4ff;--white:#fff;--pop:"Mochiy Pop One",sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;font:500 16px/1.75 "M PLUS Rounded 1c","Meiryo",sans-serif;color:var(--navy);background:#fff;padding-bottom:72px;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}a{color:inherit}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:4px solid var(--sky);outline-offset:3px}
+.w{max-width:1080px;margin:auto;padding:0 18px;position:relative}
+h1,h2{font-family:var(--pop);font-weight:400;line-height:1.35;margin:0;text-wrap:balance}h2{font-size:clamp(27px,5.4vw,46px)}
+section{padding:64px 0;position:relative}p{margin:12px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:10px 28px;border:3px solid var(--navy);border-radius:16px;background:var(--sun);color:var(--navy);font-weight:800;font-size:17px;line-height:1.3;font-family:inherit;text-decoration:none;box-shadow:0 5px 0 var(--navy);cursor:pointer;transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translateY(2px);box-shadow:0 3px 0 var(--navy)}.btn:active{transform:translateY(5px);box-shadow:none}
+/* hero */
+.hero{background:var(--hero,var(--navy));color:#fff;padding:0;overflow:hidden}
+.wall{display:grid;gap:12px;transform:rotate(-5deg) scale(1.12);padding:6px 0 0;margin-top:-34px}
+.row{display:flex;gap:12px;width:max-content;animation:go 60s linear infinite}.row.r{animation-direction:reverse}
+.row img{width:clamp(118px,11vw,150px);border-radius:12px;flex:none}
+@keyframes go{to{transform:translateX(calc(-50% - 6px))}}
+.hero .in{position:relative;margin-top:-74px;padding:44px 18px 34px;text-align:center;background:linear-gradient(transparent,var(--hero,var(--navy)) 78px)}
+.hero svg.logo{width:min(360px,86vw);margin:auto;display:block;filter:drop-shadow(0 4px 0 #0005)}
+.hero h1{font-size:clamp(22px,4.4vw,36px);margin:10px 0 20px}
+.find{display:flex;gap:8px;max-width:560px;margin:auto}.find input{flex:1;min-width:0;min-height:58px;border:3px solid #fff;border-radius:16px;padding:0 16px;font-weight:700;font-size:17px;font-family:inherit;color:var(--navy)}
+.find .btn{box-shadow:none;border-color:var(--sun);flex:none;padding:10px 22px}
+.hero small{display:block;margin-top:12px;font-size:14px}
+.tick{background:var(--sun);font-weight:700;font-size:14.5px;padding:10px 0;border-bottom:3px solid var(--navy)}.tick a{white-space:nowrap}
+/* sayo */
+.sy{background:#b9a5ff}.sy .two{margin-top:0;grid-template-columns:330px 1fr;gap:48px}.mv{border:4px solid var(--navy);border-radius:22px;overflow:hidden;transform:rotate(-2deg);background:var(--navy);width:100%;margin:auto}.mv video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover}.sy p{font-weight:700;font-size:17.5px}.sy .cnt{font-size:14.5px}
+/* shops */
+.shops{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:26px}
+.shop{position:relative;border-radius:18px;overflow:hidden;border:3px solid var(--navy);text-decoration:none;background:var(--c)}
+.shop img{width:100%;transition:transform .35s}.shop:hover img{transform:scale(1.06)}
+.cap{position:relative;display:block;padding:12px 14px 14px;background:var(--c)}.cap b,.cap small{display:block;line-height:1.4}.cap small{font-size:13.5px}.cap i{font-style:normal;font-weight:800;text-decoration:underline;font-size:14.5px}
+/* quality */
+.q{background:var(--sky)}.two{display:grid;grid-template-columns:1.1fr 1fr;gap:34px;align-items:center;margin-top:24px}
+.ba{position:relative;border:3px solid var(--navy);border-radius:18px;overflow:hidden;aspect-ratio:584/352;--x:50%}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.ba img+img{clip-path:inset(0 0 0 var(--x))}
+.ba::after{content:"";position:absolute;top:0;bottom:0;left:var(--x);width:4px;margin-left:-2px;background:#fff}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:2;margin:0}
+.ba:focus-within{outline:4px solid var(--navy);outline-offset:3px}
+.ba span{position:absolute;bottom:10px;padding:2px 12px;border-radius:8px;background:var(--navy);color:#fff;font-weight:800;z-index:1}.ba .l{left:10px}.ba .rr{right:10px}
+.rk{list-style:none;margin:0;padding:0}.rk li{display:grid;grid-template-columns:58px 1fr auto;align-items:center;gap:12px;padding:11px 0;border-bottom:2px solid var(--navy)}.rk b{font:400 27px/1 var(--pop)}.rk em{font-style:normal;font-weight:800;white-space:nowrap}
+/* bundle */
+.b{background:var(--sun)}.sim{background:#fff;border:3px solid var(--navy);border-radius:22px;padding:24px;margin-top:24px}
+.sim label{display:grid;grid-template-columns:108px 1fr 62px;align-items:center;gap:12px;font-weight:800;margin-bottom:12px}.sim input{width:100%;accent-color:var(--pinkd);height:32px}.sim output{text-align:right;font-variant-numeric:tabular-nums}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:7px;min-height:112px;align-content:start;margin:16px 0}
+.tiles i{aspect-ratio:1/1.41;border-radius:6px;display:grid;place-items:center;font:400 16px/1 var(--pop);border:2px solid var(--navy);background:#dcdff0}
+.tiles .A{background:var(--sky)}.tiles .S{background:#cbb9ff}.tiles .SS{background:var(--pink)}.tiles .up{animation:pop .35s ease-out}@keyframes pop{50%{transform:scale(1.22) rotate(4deg)}}
+.res{font:400 clamp(19px,3.4vw,28px)/1.45 var(--pop);margin:0;min-height:2.9em}
+/* mail */
+.m{background:var(--pink)}.m .two{margin:0;grid-template-columns:1.2fr .8fr}.m p{font-size:17.5px;font-weight:700}.pic{border:4px solid var(--navy);border-radius:22px;overflow:hidden;transform:rotate(2.5deg);max-width:310px;margin:auto}
+/* voice */
+.vo{overflow:hidden;margin-top:34px}.vo div{display:flex;gap:14px;width:max-content;animation:go 70s linear infinite}.vo p{margin:0;width:290px;flex:none;border:3px solid var(--navy);border-radius:16px;padding:16px 18px;font-weight:700}
+/* help */
+.h{background:var(--navy);color:#fff}.help{display:grid;grid-template-columns:1fr 1fr;gap:0 34px;margin-top:18px}.help a{display:flex;justify-content:space-between;gap:12px;padding:15px 2px;border-bottom:2px solid #ffffff40;text-decoration:none;font-weight:700}.help a::after{content:"›";color:var(--sun);font-size:22px;line-height:1}
+.bar{position:fixed;inset:auto 0 0;z-index:20;background:#fff;border-top:3px solid var(--navy);display:grid;grid-template-columns:1fr 1fr 1fr 1.25fr}.bar a{min-height:60px;display:grid;place-items:center;text-decoration:none;font-weight:800;font-size:14px}.bar a:last-child{background:var(--pink)}
+@media(max-width:760px){.mv{max-width:270px}section{padding:56px 0}.shops{grid-template-columns:1fr 1fr;gap:12px}.two,.m .two,.sy .two,.help{grid-template-columns:1fr}.sim{padding:18px}.sim label{grid-template-columns:84px 1fr 50px}.pic{max-width:230px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body id="top">
 <!--SPRITE-->
 <!-- アイコン -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -104,645 +151,42 @@
     </g>
   </symbol>
 </svg>
-<!--/SPRITE-->
 
-<div class="sky-deco" aria-hidden="true">
-  <svg class="s1" viewBox="0 0 24 24"><use href="#i-star"/></svg>
-  <svg class="s2" viewBox="0 0 24 24"><use href="#i-star"/></svg>
-  <svg class="s3" viewBox="0 0 24 24"><use href="#i-star"/></svg>
-  <svg class="s4" viewBox="0 0 24 24"><use href="#i-star"/></svg>
-  <svg class="s5" viewBox="0 0 24 24"><use href="#i-star"/></svg>
-</div>
-
-<header class="topbar">
-  <div class="wrap">
-    <a class="brand" href="#top" aria-label="ねこねこショップ☆ トップへ"><svg viewBox="0 0 300 64"><use href="#logo-bar"/></svg></a>
-    <nav class="nav" aria-label="ページ内メニュー">
-      <a href="#news">お知らせ</a>
-      <a href="#rank">ランク・料金</a>
-      <a href="#voice">お客様の声</a>
-      <a href="#campaign" class="hot">おまとめ特典</a>
-      <a href="#upgrade">アップグレード</a>
-      <a href="#style">画風</a>
-      <a href="#trade">発送・お取引</a>
-      <a href="#qa">Q&amp;A</a>
-      <a href="#resale">再出品</a>
-      <a href="#mail">メルマガ・リクエスト</a>
-      <a href="list.html">制作可能キャラ</a>
-    </nav>
-  </div>
-</header>
-
-<main id="top">
-
-<!-- ===== ヒーロー ===== -->
 <section class="hero">
-  <div class="wrap hero-main">
-    <div class="hero-text">
-      <div class="hero-logo"><svg viewBox="0 0 640 230" role="img" aria-label="ねこねこショップ☆"><use href="#logo-big"/></svg></div>
-      <p class="hero-lead">AIで作った <b>A4サイズのポスター</b> を、1枚ずつ丁寧に仕上げてお届けします</p>
-      <div class="holiday-top" data-until="2027-01-03">
-        <b>年末年始の発送休業　12/30（水）〜1/2（土）</b>
-        <span>12/28（月）のご決済分までは、12/29（火）までに発送します。<br>12/29（火）以降のご決済分は、1/3（日）以降に順次発送します。</span>
-      </div>
-    </div>
-    <div class="hero-pic">
-      <div class="frame"><video id="sayo-mv" src="assets/video/sayo_mv1.mp4" poster="assets/video/sayo_mv1_poster.jpg" autoplay muted loop playsinline controls preload="metadata" style="width:100%;height:auto;display:block;border-radius:inherit;" aria-label="看板娘のさよ「よろしくお願いします♪」"></video><script>var v=[["assets/video/sayo_mv1.mp4","assets/video/sayo_mv1_poster.jpg"],["assets/video/sayo_mv2.mp4","assets/video/sayo_mv2_poster.jpg"],["assets/video/sayo_mv3.mp4","assets/video/sayo_mv3_poster.jpg"],["assets/video/sayo_mv4.mp4","assets/video/sayo_mv4_poster.jpg"],["assets/video/sayo_mv5.mp4","assets/video/sayo_mv5_poster.jpg"],["assets/video/sayo_mv6.mp4","assets/video/sayo_mv6_poster.jpg"],["assets/video/sayo_mv7.mp4","assets/video/sayo_mv7_poster.jpg"]];var p=v[Math.floor(Math.random()*v.length)];var el=document.getElementById("sayo-mv");el.poster=p[1];el.src=p[0];</script></div>
-      <div style="margin-top:14px;text-align:center;font-size:12.5px;line-height:1.4;font-weight:700;color:var(--ink-soft)">ランダムで7個の動画が流れます</div><span class="tag">看板娘のさよです</span>
-      <svg class="star" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg>
-    </div>
-  </div>
-  <div class="wrap">
-    <!-- スマホだけに出す「キャラ一覧」大ボタン -->
-    <a class="sp-list" href="list.html">
-      <span class="pic"><img src="assets/img/sayo_conbini.webp" alt="" loading="lazy" width="720" height="1020"></span>
-      <span class="txt"><span class="nb">NEW あり</span><b>制作可能キャラ一覧</b><small>作品名・キャラ名で検索できます</small></span>
-      <span class="go"><svg width="18" height="18" style="transform:rotate(90deg)"><use href="#i-top"/></svg></span>
-    </a>
-    <nav class="quick" aria-label="よく見られる項目">
-      <a href="#news"><span class="ic c-pink"><svg><use href="#i-bell"/></svg></span>お知らせ<small>最新情報・休業日</small></a>
-      <a href="#rank"><span class="ic c-lav"><svg><use href="#i-crown"/></svg></span>ランク・料金<small>B / A / S / SS</small></a>
-      <a href="#campaign"><span class="ic c-sun"><svg><use href="#i-gift"/></svg></span>おまとめ特典<small>10枚で無料UP</small></a>
-      <a href="#trade"><span class="ic c-sky"><svg><use href="#i-truck"/></svg></span>発送方法<small>ゆうパケットポスト</small></a>
-      <a href="#style"><span class="ic c-mint"><svg><use href="#i-palette"/></svg></span>画風<small>wa・ni などの記号</small></a>
-      <a href="#mail"><span class="ic c-pink"><svg><use href="#i-heart"/></svg></span>リクエスト<small>キャラのご要望</small></a>
-      <a href="list.html"><span class="ic c-lav"><svg><use href="#i-list"/></svg></span>キャラ一覧<small>対応キャラ</small></a>
-      <a href="#qa"><span class="ic c-sky"><svg><use href="#i-q"/></svg></span>Q&amp;A<small>よくある質問</small></a>
-      <a href="#data"><span class="ic c-sky"><svg><use href="#i-data"/></svg></span>データ希望<small>Aランク以上</small></a>
-      <a href="#resale"><span class="ic c-mint"><svg><use href="#i-redo"/></svg></span>再出品<small>売れなかった商品だけ</small></a>
-      <a href="#shops"><span class="ic c-sun"><svg><use href="#i-shop"/></svg></span>出品アカウント<small>4店舗</small></a>
-    </nav>
-  </div>
-</section>
-
-<!-- ===== お知らせ ===== -->
-<section class="block" id="news">
-  <div class="wrap">
-    <div class="sec-title"><span class="ic c-pink"><svg><use href="#i-bell"/></svg></span><h2>お知らせ</h2><span class="en">NEWS</span></div>
-    <div class="card">
-      <!-- 新しいお知らせは一番上に追加してください -->
-      <ul class="news">
-        <li><time>12/28</time><div><span class="new">NEW</span><a href="#shops">本館の出品を再開しました</a>　全4店舗で出品しています</div></li>
-        <li><time>12/22</time><div><a href="#xmas">クリスマス特典（12/24〜27）は、終了しました</a>　メルマガ登録者さま限定の特典でした</div></li>
-        <li><time>12/22</time><div><span class="new">NEW</span><a href="list.html#g-NEW">制作可能キャラに14名を追加しました</a>　ひきこまり吸血姫の悶々・魔法のステージファンシーララ・カードキャプターさくら・ラブプラス ほか</div></li>
-        <li><time>12/19</time><div><span class="new">NEW</span><a href="list.html#g-NEW">作れるキャラが6人増えました</a>　Fate・エヴァンゲリオン・プリキュア・ようこそ実力至上主義の教室へ ほか</div></li>
-        <li><time>12/19</time><div>ねこねこショップ（本館）は、しばらく出品をお休みします。再開時はこちらでお知らせします</div></li>
-        <li><time>12/18</time><div><span class="new">NEW</span>年末年始の発送休業：12/30（水）〜1/2（土）はお休みします</div></li>
-        <li><time>12/10</time><div><span class="new">NEW</span><a href="#style">画風</a>に「vs」を追加し、店舗ごとのメイン画風を掲載しました</div></li>
-        <li><time>12/9</time><div><span class="new">NEW</span><a href="list.html#g-NEW">作れるキャラが97人増えました</a>　ダンガンロンパ・アカメが斬る！・勝利の女神:NIKKE・一騎当千 ほか</div></li>
-        <li><time>12/9</time><div><span class="new">NEW</span><a href="#shops">ぐるなっしゅが出品を再開しました</a>　全4店舗で出品しています</div></li>
-        <li><time>12/5</time><div><span class="new">NEW</span><a href="#report">モザイクの付け忘れをご報告いただいた方へのお礼を、SSランク5枚にしました</a>　同じ商品は、最初にご報告いただいた1名様が対象です</div></li>
-        <li><time>12/5</time><div><span class="new">NEW</span><a href="#shops">ねっぴおーろが出品を再開しました</a></div></li>
-        <li><time>12/3</time><div><a href="list.html#g-NEW">作れるキャラが30人増えました</a>　回復術士のやり直し・大きい女の子は好きですか?・魔都精兵のスレイブ・監獄学園 ほか</div></li>
-        <li><time>12/2</time><div>ぐるなっしゅとねっぴおーろは、しばらく休止します。再開時はこちらでお知らせします</div></li>
-        <li><time>11/30</time><div><span class="new">NEW</span><a href="#bf">ブラックフライデーの特典は、終了しました</a>　メルマガ登録者さま限定の特典内容（ランクアップ・SSプレゼント）を掲載しました</div></li>
-        <li><time>11/25</time><div><a href="list.html#g-NEW">作れるキャラが2人増えました</a>　陰の実力者になりたくて・ラングリッサー モバイル</div></li>
-        <li><time>11/24</time><div>メルマガ限定のブラックフライデー特典をお知らせしました（11/27〜29）</div></li>
-        <li><time>11/24</time><div><a href="list.html#g-NEW">作れるキャラが13人増えました</a>　封神演義・逮捕しちゃうぞ・推しの子・転生ゴブリンだけど質問ある？ ほか</div></li>
-        <li><time>11/21</time><div><a href="#style">画風</a>に「⑫ dm」「⑬ om」を追加しました</div></li>
-        <li><time>11/21</time><div>メルマガ限定キャンペーンを配信しました　ご登録者さまだけの勤労特典（11/23まで）</div></li>
-        <li><time>11/14</time><div><a href="list.html#g-NEW">作れるキャラが20人増えました</a>　彼女は友達ですか？恋人ですか？それともトメフレですか？・それでも町は廻っている・宇宙の騎士テッカマンブレード・それゆけ!宇宙戦艦ヤマモト・ヨーコ ほか</div></li>
-        <li><time>11/3</time><div><a href="list.html#g-NEW">作れるキャラが15人増えました</a>　BLEACH Mirrors High・巨乳令嬢MC学園・大悪司・追放された転生重騎士はゲーム知識で無双する ほか</div></li>
-        <li><time>11/2</time><div><a href="list.html#g-NEW">作れるキャラが10人増えました</a>　Lv2からチートだった元勇者候補のまったり異世界ライフ・新米オッサン冒険者</div></li>
-        <li><time>10/31</time><div class="past">メルマガ限定キャンペーンを配信しました　メルマガに登録している人だけの、ハロウィン特典（11/1まで）</div></li>
-        <li><time>10/29</time><div><a href="list.html#g-NEW">作れるキャラが27人増えました</a>　BLEACH・はじめの一歩・はじめてのギャル・アイシールド21 ほか</div></li>
-        <li><time>10/27</time><div><a href="list.html#g-NEW">作れるキャラが6人増えました</a>　からかい上手の高木さん・転生ゴブリンだけど質問ある？・魔法のアイドルパステルユーミ・魔法の姉妹ルルットリリィ</div></li>
-      </ul>
-      <details class="older"><summary>過去のお知らせを見る</summary>
-      <ul class="news">
-        <li><time>10/23</time><div><a href="list.html#g-NEW">作れるキャラが21人増えました</a>　盾の勇者の成り上がり・勇者王ガオガイガー・勇者警察ジェイデッカー・勇者特急マイトガイン</div></li>
-        <li><time>10/21</time><div><a href="list.html#g-NEW">作れるキャラが31人増えました</a>　死亡遊戯で飯を食う・ブラッククローバー・生徒会にも穴はある ほか</div></li>
-        <li><time>10/20</time><div><a href="#report">モザイクの付け忘れにお気づきの際はご報告ください</a>　ご報告いただいた方に、お好きな1枚をSSランクでプレゼント</div></li>
-        <li><time>10/17</time><div><a href="list.html#g-NEW">作れるキャラが11人増えました</a>　Fate・推しの子・変幻退魔夜行 カルラ舞う ほか</div></li>
-        <li><time>10/16</time><div><a href="#campaign">おまとめキャンペーン開催</a>　他店舗の商品も、まとめて無料で高画質化します</div></li>
-        <li><time>10/9</time><div><a href="list.html#g-NEW">作れるキャラが14人増えました</a>　宇宙海賊サラ・ヤッターマン・エスパー魔美・地獄楽 ほか</div></li>
-        <li><time>9/19</time><div class="past">メルマガ限定キャンペーン（シルバーウィーク特別内容）を配信しました</div></li>
-        <li><time>9/12</time><div><a href="#style">画風</a>に「⑪ mj」を追加しました</div></li>
-        <li><time>9/7</time><div><a href="#qa">Q&amp;A</a>に「商品が届かない」を追加しました</div></li>
-        <li><time>9/3</time><div><a href="#mail">リクエストフォーム</a>を公開しました</div></li>
-        <li><time>8/13</time><div class="past">メルマガ限定キャンペーンを配信しました</div></li>
-        <li><time>7/28</time><div><a href="#qa">Q&amp;A</a>に「別々に落札した場合の同梱・送料」を追加しました</div></li>
-        <li><time>7/25</time><div class="past">メルマガ限定キャンペーンを配信／メルマガ限定リクエストフォームを設置しました</div></li>
-        <li><time>7/3</time><div class="past">メルマガ限定キャンペーンを配信しました</div></li>
-      </ul>
-      </details>
-      <div class="holiday">
-        <svg><use href="#i-cal"/></svg>
-        <div><b>発送休業日</b><br><b class="mark">12/30（水）〜1/2（土）は発送をお休みします。</b><br>12/28（月）のご決済分までは、12/29（火）までに発送します。<br>12/29（火）以降のご決済分は、1/3（日）以降に順次発送します。</div>
-      </div>
-    </div>
-
-    <!-- モザイク漏れ報告のお願い（10/20） -->
-    <div class="cmp report" id="report">
-      <span class="ribbon">ご協力のお願い</span>
-      <h3>モザイクの付け忘れを見つけたら、教えてください</h3>
-      <p>1枚ずつチェックしていますが、モザイクがかかっていない商品が、たまにあるようです。<span class="mark">ご報告いただいた方には、お礼としてお好きな商品をSSランクで5枚、無料でプレゼントします。</span></p>
-      <div class="grid2" style="margin-top:12px">
-        <div>
-          <p style="font-weight:800;margin-bottom:4px">ご報告方法</p>
-          <ol class="steps">
-            <li>モザイクがかかっていない商品の<b>オークションID</b> を、メルマガへの返信または取引メッセージで、<b>お気づきの際はお早めに</b>お知らせください。</li>
-            <li>お礼としてご希望の商品の<b>オークションID</b> と <b>キャラ名</b> も、あわせてお知らせください。</li>
-          </ol>
-        </div>
-        <div>
-          <p style="font-weight:800;margin-bottom:4px">お礼の条件</p>
-          <ul class="checklist" style="grid-template-columns:1fr">
-            <li>同じ商品は、<b>最初にご報告いただいた1名様</b>がお礼の対象です</li>
-            <li>ご自身が入札していない商品も対象です。<b>無料</b>でお届けします</li>
-            <li>落札済み・出品中を問わず、どの商品からでもお選びいただけます</li>
-            <li>お取引中の商品がある場合は、同梱して発送します</li>
-            <li>お取引中の商品がない場合は、お名前とご住所をお伺いし、郵送します</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== ランク ===== -->
-<section class="block" id="rank">
-  <div class="wrap">
-    <div class="sec-title"><span class="ic c-lav"><svg><use href="#i-crown"/></svg></span><h2>ランクと料金</h2><span class="en">RANK</span></div>
-    <div class="talk">
-      <div class="face"><img src="assets/img/sayo_angel.webp" alt="" loading="lazy"></div>
-      <div class="bubble">ランクは、<span class="mark">落札した金額で、自動で決まります</span>。サイズはすべてA4のフチなし印刷です。</div>
-    </div>
-    <div class="ranks">
-      <div class="rank rk-b">
-        <div class="lv">B</div>
-        <div class="price">〜1,199円</div>
-        <div class="how">通常印刷</div>
-        <ul><li>拡大<b>なし</b></li><li>解像度<b>約1224×1736px</b></li><li>データ容量<b>約2.6MB</b></li></ul>
-      </div>
-      <div class="rank rk-a">
-        <div class="lv">A</div>
-        <div class="price">1,200円〜</div>
-        <div class="how">4倍に高画質化</div>
-        <ul><li>拡大<b>4倍</b></li><li>解像度<b>約4896×6944px</b></li><li>データ容量<b>約13MB</b></li></ul>
-      </div>
-      <div class="rank rk-s">
-        <div class="lv">S</div>
-        <div class="price">即決</div>
-        <div class="how">4倍＋光沢紙</div>
-        <ul><li>拡大<b>4倍</b></li><li>紙<b>クリスピア</b></li><li>データ容量<b>約13MB</b></li></ul>
-      </div>
-      <div class="rank rk-ss">
-        <svg class="crown" viewBox="0 0 24 24"><use href="#i-crown"/></svg>
-        <div class="lv">SS</div>
-        <div class="price">即決＋500円</div>
-        <div class="how">8倍＋最高画質</div>
-        <ul><li>拡大<b>8倍</b></li><li>紙<b>クリスピア</b></li><li>データ容量<b>約110MB</b></li></ul>
-      </div>
-    </div>
-    <div class="notebox">
-      <p>★ <b>1,199円と1,200円で、ランクが変わります</b>（1,199円まではB、1,200円からA）</p>
-      <p>★ SSの「最高画質」は、通常より大幅に時間をかけて（<b>約8倍</b>）丁寧に印刷します</p>
-      <p class="muted">※ 数値は目安です。商品により多少異なります。</p>
-    </div>
-    <div class="card quality" id="quality">
-      <h3>ランクによる画質の違い</h3>
-      <p>違いは「<b>データの細かさ</b>」「<b>印刷の設定</b>」「<b>用紙</b>」の3つです。</p>
-      <h4><i>1</i>データの細かさ（瞳の光を約60倍に拡大）</h4>
-      <div class="q-row three">
-        <figure class="q-fig q-b"><img src="assets/img/q_data_b.webp" alt="B の拡大イメージ" loading="lazy"><span class="q-tag">B</span><figcaption><b>大きなブロック状</b>約212万画素</figcaption></figure>
-        <figure class="q-fig q-a"><img src="assets/img/q_data_as.webp" alt="A・S の拡大イメージ" loading="lazy"><span class="q-tag">A・S</span><figcaption><b>ふちがギザギザ</b>約3,400万画素</figcaption></figure>
-        <figure class="q-fig q-ss"><img src="assets/img/q_data_ss.webp" alt="SS の拡大イメージ" loading="lazy"><span class="q-tag">SS</span><figcaption><b>ふちまでなめらか</b>約1億3,600万画素</figcaption></figure>
-      </div>
-      <h4><i>2</i>印刷の設定（同じ瞳を印刷したイメージ）</h4>
-      <div class="q-row two">
-        <figure class="q-fig q-a"><img src="assets/img/q_print_std.webp" alt="B〜S の拡大イメージ" loading="lazy"><span class="q-tag">B〜S</span><figcaption><b>標準の設定</b>インクの粒が見え、ふちがわずかに粗くなります</figcaption></figure>
-        <figure class="q-fig q-ss"><img src="assets/img/q_print_ss.webp" alt="SS の拡大イメージ" loading="lazy"><span class="q-tag">SS</span><figcaption><b>最高画質の設定</b>粒が見えないほど緻密で、ふちまでなめらかです</figcaption></figure>
-      </div>
-      <div class="q-time">
-        <b>1枚の印刷にかける時間</b>
-        <div class="q-bar"><span>B〜S</span><i style="width:10%"></i><em>1</em></div>
-        <div class="q-bar ss"><span>SS</span><i style="width:80%"></i><em>約8倍</em></div>
-        <p>プリンターのヘッドが <span class="mark">何度も往復</span> して、極小のインクの粒を <span class="mark">すき間なく</span> 重ねます。</p>
-      </div>
-      <h4><i>3</i>用紙（S・SSは写真用紙クリスピア）</h4>
-      <img class="q-banner" src="assets/img/q_crispia.webp" alt="エプソン写真用紙クリスピア（高光沢）の紹介" loading="lazy">
-      <div class="q-feat">
-        <div><img src="assets/img/q_paper.webp" alt="瞳の拡大" loading="lazy"><b>高光沢</b><p>写真のようなツヤで、<br>髪や瞳がきらめきます</p></div>
-        <div><img src="assets/img/q_gamut.webp" alt="色の表現範囲の比較図" loading="lazy"><b>黒が締まる</b><p>色の表現範囲が<br>約10%アップ</p></div>
-        <div><img src="assets/img/q_layer.webp" alt="7層構造の図" loading="lazy"><b>7層構造</b><p>発色と色の<br>安定性がアップ</p></div>
-      </div>
-      <p class="muted">※ 拡大画像は違いを分かりやすくしたイメージです。実際の見え方は商品により異なります。</p>
-    </div>
-  </div>
-</section>
-
-<!-- ===== お客さまの声（ヤフオク各店の評価コメントから。原文のまま、決まり文句は「…」で省略） ===== -->
-<section class="block" id="voice">
-  <div class="wrap">
-    <div class="sec-title"><span class="ic c-sun"><svg><use href="#i-star"/></svg></span><h2>お客様の声</h2><span class="en">VOICE</span></div>
-    <p class="muted" style="margin:-6px 0 14px">ヤフオクの評価コメントから、お客様の声をご紹介します（原文のまま・一部省略）。</p>
-    <div class="voices" id="voices">
-      <p class="voice pk"><span class="st">★★★★★</span>素晴らしい作品です。もし好きなキャラがいた場合、購入する事をオススメします。大変満足です!</p>
-      <p class="voice"><span class="st">★★★★★</span>実物は艶があってとても綺麗なので感激しました。</p>
-      <p class="voice lv"><span class="st">★★★★★</span>非常にクオリティが高くキャラのイメージもそのままでとても好きです。</p>
-      <p class="voice"><span class="st">★★★★★</span>女ですが、とても美しいイラストで思わず購入させて頂きました</p>
-      <p class="voice sk"><span class="st">★★★★★</span>クリアファイルに入った丁寧な配送ありがとうございました。</p>
-      <p class="voice"><span class="st">★★★★★</span>いつも素晴らしい作品を、ありがとうございます。</p>
-      <p class="voice pk"><span class="st">★★★★★</span>非常にクオリティー高くとても綺麗で良かったです。また次回も何かご依頼させて頂きたく存じます。</p>
-      <p class="voice"><span class="st">★★★★★</span>めっちゃ美人でいいですね。絵は綺麗だし、気に入りました。</p>
-      <p class="voice lv"><span class="st">★★★★★</span>梱包も丁寧で、商品の状態もとても良かったです。</p>
-      <p class="voice"><span class="st">★★★★★</span>今、中を開けて確認しましたが…良い仕上がりですね。気に入ってしまいました。</p>
-      <p class="voice sk"><span class="st">★★★★★</span>作品の方も大変気に入っております！次回も是非また宜しくお願い致します</p>
-      <p class="voice"><span class="st">★★★★★</span>丁寧な梱包と素晴らしいイラストで大変満足しております。</p>
-      <p class="voice pk"><span class="st">★★★★★</span>本日無事届きました！最高でした。</p>
-      <p class="voice"><span class="st">★★★★★</span>商品はとても気に入りました。高画質がどれほどの物なのかとても興味が湧きました。</p>
-      <p class="voice lv"><span class="st">★★★★★</span>大変にきれいな作品で満足しています。</p>
-      <p class="voice"><span class="st">★★★★★</span>迅速丁寧な対応有難うございました。とても信頼出来る出品者様です。</p>
-    </div>
-    <div class="voice-more"><button type="button" onclick="document.getElementById('voices').classList.add('open')">もっと見る（あと10件）</button></div>
-  </div>
-</section>
-
-<!-- ===== おまとめ特典 ===== -->
-<section class="block" id="campaign">
-  <div class="wrap">
-    <div class="sec-title"><span class="ic c-sun"><svg><use href="#i-gift"/></svg></span><h2>おまとめ特典</h2><span class="en">CAMPAIGN</span></div>
-
-    <!-- ブラックフライデー（11/27〜29）は終了。中身は終了後に公開（登録したくなる案内）。合言葉は書かない -->
-    <div class="hw" id="xmas">
-      <span class="ribbon">メルマガご登録者さま限定</span>
-      <div class="hw-head">
-        <span class="hw-ic" aria-hidden="true">🎄</span>
-        <div>
-          <h3>クリスマス特典は、終了しました</h3>
-          <p class="hw-date">12月24日（木）〜 27日（日）の4日間でした</p>
-        </div>
-      </div>
-      <p style="margin:12px 0 6px">クリスマス特典は、メルマガ登録者様限定でお届けしました。</p>
-      <ul class="hw-notes">
-        <li>全店舗が対象でした</li>
-        <li><b>次回の特典は、メルマガ登録者様限定でお知らせします</b></li>
-        <li>メルマガは無料で、いつでも配信停止できます</li>
-      </ul>
-      <div class="hw-cta">
-        <p><b>次回の特典を見逃さないよう、ぜひご登録ください（無料）</b></p>
-        <a class="btn sky" href="https://docs.google.com/forms/d/e/1FAIpQLSff_8JDBhhR4v01TJLgXbiaox4jvobafaizHJTGWckNsbKI6Q/viewform" target="_blank" rel="noopener"><svg><use href="#i-mail"/></svg>メルマガに登録する</a>
-        <p style="margin:8px 0 0;font-size:.9em">配信はいつでも停止できます</p>
-      </div>
-    </div>
-
-    <div class="hw" id="bf">
-  <span class="ribbon">メルマガご登録者さま限定</span>
-  <div class="hw-head">
-    <span class="hw-ic" aria-hidden="true">🎁</span>
-    <div>
-      <h3>ブラックフライデーの特典は、終了しました</h3>
-      <p class="hw-date">11月27日（金）〜 29日（日）の3日間でした</p>
-    </div>
-  </div>
-  <p style="margin:12px 0 6px">メルマガ登録者様限定で、次の特典をお届けしました。</p>
-  <ul class="hw-notes">
-    <li><b>落札商品はすべて「1つ上のランク」でお届けしました</b>（B→A、A→S、S→SS）。追加料金はかかりません</li>
-    <li>まとめて落札された方はさらにランクアップし、Sを10枚以上落札された方にはSSをプレゼントしました</li>
-    <li>全店舗が対象でした</li>
-    <li><b>このようなメルマガ限定の特典は、今後も登録者様限定でお届けします</b></li>
-    <li>12/24〜27には、クリスマス特典をお届けしました</li>
-  </ul>
-  <div class="hw-cta">
-    <p><b>次回の特典を見逃さないよう、ぜひご登録ください（無料）</b></p>
-    <a class="btn sky" href="https://docs.google.com/forms/d/e/1FAIpQLSff_8JDBhhR4v01TJLgXbiaox4jvobafaizHJTGWckNsbKI6Q/viewform" target="_blank" rel="noopener"><svg><use href="#i-mail"/></svg>メルマガに登録する</a>
-    <p style="margin:8px 0 0;font-size:.9em">配信はいつでも停止できます</p>
-  </div>
-</div>
-    <!-- いつもの常設のおまとめ特典（メルマガ限定のBFと区別する） -->
-    <div style="margin:22px 0 12px;padding:12px 16px;border-radius:16px;background:#e8fbf4;border:2px solid #9be3cc"><b style="font-size:16px">✅ 以下は常設の特典です（どなたでもご利用いただけます）</b><br><span style="font-size:13.5px">下記の「おまとめ特典」は常時実施しています。メルマガ未登録の方もご利用いただけます（ブラックフライデーのような、メルマガ限定の特典ではありません）。</span></div>
-    <div class="grid2">
-      <div class="perk">
-        <div class="from"><span class="chip" style="background:#9aa7c7">B</span><small>10枚以上</small></div>
-        <div class="arrow"></div>
-        <div class="to"><span class="chip" style="background:#3fb3f5">A</span><small>無料UP</small></div>
-        <div class="perk-body"><b>Bランク以上を10枚以上</b><p>Bランクの商品が、すべてAランクになります（Sランクはそのまま）。<br>例：B8枚＋S2枚 → <b>A8枚＋S2枚</b>でお届けします。</p></div>
-      </div>
-      <div class="perk">
-        <div class="from"><span class="chip" style="background:#9a7cff">S</span><small>10枚以上</small></div>
-        <div class="arrow"></div>
-        <div class="to"><span class="chip" style="background:linear-gradient(135deg,#ff6fa8,#ffb340);font-size:17px">SS</span><small>無料UP</small></div>
-        <div class="perk-body"><b>Sランクを10枚以上</b><p>すべてSSランクになります。例：S9枚＋B1枚は対象外となります。</p></div>
-      </div>
-    </div>
-
-    <div class="cmp">
-      <span class="ribbon">開催中 10/16〜</span>
-      <h3>他店舗の商品も、まとめて無料で高画質化</h3>
-      <p>いずれか1店舗で、Bランク以上（B・Sあわせて）を10枚以上<span class="matome">おまとめ取引</span>すると、<span class="mark">他店舗で落札した商品も</span>無料で高画質化します。</p>
-      <div class="ex">
-        <div><span class="pill">本館 10枚おまとめ</span>＋<span class="pill">ねっぴおーろ 3枚</span><span class="eq">＝ 13枚 無料UP</span></div>
-        <div><span class="pill">アンティークshop 10枚おまとめ</span>＋<span class="pill">本館 1枚</span>＋<span class="pill">ぐるなっしゅ 2枚</span><span class="eq">＝ 13枚 無料UP</span></div>
-      </div>
-      <p class="muted" style="margin:8px 0">全4店舗が対象です。</p>
-      <div class="warn"><svg><use href="#i-alert"/></svg><div><b>決済は、ほぼ同じ時間帯にお願いします。</b><br>朝に本館で決済し、1時間後にアンティークshopで決済するなど、間隔が空くと対象外になる場合があります。</div></div>
-      <p class="muted" style="margin-top:10px">S→SSも、他店舗の分を合算します（例：本館8枚＋姉妹館2枚）。その場合は<span class="msg">SS希望 合計〇枚</span> とメッセージをお送りください。メッセージがない場合は、Sランクで発送します。</p>
-    </div>
-    <p class="muted" style="margin-top:12px">※ 期間限定で条件が良くなる場合があります。メルマガ登録者様にのみお知らせします。</p>
-  </div>
-</section>
-
-<!-- ===== アップグレード ===== -->
-<section class="block" id="upgrade">
-  <div class="wrap">
-    <div class="sec-title"><span class="ic c-sky"><svg><use href="#i-up"/></svg></span><h2>有料ランクアップ</h2><span class="en">UPGRADE</span></div>
-    <div class="grid2">
-      <div class="card">
-        <h3>Aランクをご希望の場合</h3>
-        <p>Aランクは <b>1枚 1,200円</b>。不足分は「アップグレード専用商品」でお支払いください。</p>
-        <ol class="steps">
-          <li>落札後、取引メッセージで<b>枚数</b> をお知らせください。開始価格より高く落札した商品がある場合は、<b>差額の合計</b> もご記入ください。</li>
-          <li>差額分の「アップグレード専用商品」を出品します。</li>
-          <li><b>商品と専用商品を合わせて<span class="matome">「おまとめ取引」</span></b>してください。</li>
-        </ol>
-        <div class="calc"><div class="h">例1）899円の商品2枚をAランクに</div><div class="b">899円×2 ＋ 専用商品 602円 ＝ <span class="sum">2,400円</span><br>メッセージ：<code>Aランク2枚</code></div></div>
-        <div class="calc"><div class="h">例2）899円×2枚と950円×1枚を、Aランクに</div><div class="b">899円×2 ＋ 950円 ＋ 専用商品 852円 ＝ <span class="sum">3,600円</span><br>メッセージ：<code>Aランク3枚852円</code></div></div>
-        <p class="muted" style="margin-top:8px">メッセージは、いずれか1つの商品にお送りいただければ結構です。</p>
-      </div>
-      <div class="card">
-        <h3>SSランクをご希望の場合</h3>
-        <p>即決価格に<b>500円</b> を追加すると、SSランク（8倍の大きさ＋最高画質の印刷設定で印刷＋クリスピア）になります。</p>
-        <p>高画質化のため、SSランクは<b class="mark">他のランクの約8倍の時間をかけて印刷</b>します。</p>
-        <ol class="steps">
-          <li>即決で落札したら、<code class="msg">SSランク希望</code> とメッセージをお送りください。</li>
-          <li>500円の「アップグレード専用商品」を出品します。</li>
-          <li><b>商品と専用商品を合わせて<span class="matome">「おまとめ取引」</span></b>してください。</li>
-        </ol>
-        <div class="calc"><div class="h">例）即決1,999円の商品を、SSに</div><div class="b">1,999円 ＋ 専用商品 500円 ＝ <span class="sum">2,499円</span></div></div>
-        <div class="warn" style="margin-top:12px"><svg><use href="#i-alert"/></svg><div>他のお客様の商品との取り違えを防ぐため、<b>専用商品だけのお取引はできません</b>。必ず、<span class="matome">おまとめ取引</span>にしてください。</div></div>
-      </div>
-    </div>
-
-    <div class="card" id="data" style="margin-top:14px">
-      <h3><svg width="22" height="22" style="color:var(--sky)"><use href="#i-data"/></svg>データで受けとる（Aランク以上）</h3>
-      <p>保管場所に困るというご意見をいただいたため、Aランク以上は <b>印刷した紙のかわりに、データで</b> お渡しできるようになりました。</p>
-      <div class="grid2" style="margin-top:8px">
-        <dl class="kv">
-          <dt>形式</dt><dd>PNG（ダウンロード用のURLをお送りします）</dd>
-          <dt>A / S</dt><dd>約4896×6944px・約13MB（4倍。AとSは同じデータです）</dd>
-          <dt>SS</dt><dd>約9792×13888px・約110MB</dd>
-        </dl>
-        <div>
-          <p>ご希望の方は、ご連絡の際に<code class="msg">データ 2枚</code> のように、枚数も書いてください。差額がある場合は専用商品を出品しますので、<span class="matome">おまとめ取引</span>をお願いします。</p>
-          <p class="muted">※ 送料はヤフオクの仕様上変更できないため、通常どおり230円がかかります。</p>
-        </div>
-      </div>
-      <div class="quality data-zoom">
-        <h4>データの細かさ（瞳の光を約60倍に拡大）</h4>
-        <div class="q-row three">
-        <figure class="q-fig q-b"><img src="assets/img/q_data_b.webp" alt="B の拡大イメージ" loading="lazy"><span class="q-tag">B</span><figcaption><b>大きなブロック状</b>約212万画素</figcaption></figure>
-        <figure class="q-fig q-a"><img src="assets/img/q_data_as.webp" alt="A・S の拡大イメージ" loading="lazy"><span class="q-tag">A・S</span><figcaption><b>ふちがギザギザ</b>約3,400万画素</figcaption></figure>
-        <figure class="q-fig q-ss"><img src="assets/img/q_data_ss.webp" alt="SS の拡大イメージ" loading="lazy"><span class="q-tag">SS</span><figcaption><b>ふちまでなめらか</b>約1億3,600万画素</figcaption></figure>
-      </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== 画風 ===== -->
-<section class="block" id="style">
-  <div class="wrap">
-    <div class="sec-title"><span class="ic c-mint"><svg><use href="#i-palette"/></svg></span><h2>画風</h2><span class="en">STYLE</span></div>
-    <div class="card" style="margin-bottom:14px">
-      <div class="howto-code">
-        <span>商品の名前（タイトル）の、番号の前にあるアルファベットが画風を表します。</span>
-        <span class="title-sample">例）〜 <em>wa</em> 0423200396</span>
-      </div>
-      <p class="muted">掲載しているのは一部です。予告なく画風を変更する場合や、記号に当てはまらない画風もあります。</p>
-    </div>
-    <h3 class="style-h">店舗ごとの現在のメイン画風</h3>
-    <div class="styles main">
-      <div class="style"><span class="code">wa</span><img src="assets/img/style/wa.webp" alt="ねこねこショップ（本館）の画風 wa の見本" loading="lazy" width="420" height="596"><div class="cap">ねこねこショップ（本館）<small>現代アニメ</small></div></div>
-      <div class="style"><span class="code">om</span><img src="assets/img/style/om.webp" alt="アンティークshopの画風 om の見本" loading="lazy" width="420" height="596"><div class="cap">アンティークshop<small>大人っぽいアニメ（やわらか塗り）</small></div></div>
-      <div class="style"><span class="code">dm</span><img src="assets/img/style/dm.webp" alt="ねっぴおーろの画風 dm の見本" loading="lazy" width="420" height="596"><div class="cap">ねっぴおーろ<small>90〜2000年代アニメ風</small></div></div>
-      <div class="style"><span class="code">vs</span><img src="assets/img/style/vs.webp" alt="ぐるなっしゅの画風 vs の見本" loading="lazy" width="420" height="596"><div class="cap">ぐるなっしゅ<small>爆乳・つや有り系</small></div></div>
-    </div>
-    <details class="older style-sub"><summary>そのほかの画風を見る</summary>
-    <div class="styles">
-      <div class="style"><span class="code">va</span><img src="assets/img/style/va.webp" alt="va の見本" loading="lazy" width="420" height="596"><div class="cap">セミリアル</div></div>
-      <div class="style"><span class="code">ik</span><img src="assets/img/style/ik.webp" alt="ik の見本" loading="lazy" width="420" height="596"><div class="cap">アニメ クラシック調</div></div>
-      <div class="style"><span class="code">re</span><img src="assets/img/style/re.webp" alt="re の見本" loading="lazy" width="420" height="596"><div class="cap">水彩画</div></div>
-      <div class="style"><span class="code">dr</span><img src="assets/img/style/dr.webp" alt="dr の見本" loading="lazy" width="420" height="596"><div class="cap">スタイリッシュ線画</div></div>
-      <div class="style"><span class="code">bo</span><img src="assets/img/style/bo.webp" alt="bo の見本" loading="lazy" width="420" height="596"><div class="cap">アニメ</div></div>
-      <div class="style"><span class="code">ri</span><img src="assets/img/style/ri.webp" alt="ri の見本" loading="lazy" width="420" height="596"><div class="cap">アーティスト系アニメ</div></div>
-      <div class="style"><span class="code">me</span><img src="assets/img/style/me.webp" alt="me の見本" loading="lazy" width="420" height="596"><div class="cap">光輝くイラスト<small>クリスピア（S/SS）がおすすめ</small></div></div>
-      <div class="style"><span class="code">bs</span><img src="assets/img/style/bs.webp" alt="bs の見本" loading="lazy" width="420" height="596"><div class="cap">アニメ クラシック調2</div></div>
-      <div class="style"><span class="code">jk / ja / ni</span><img src="assets/img/style/ni.webp" alt="ni の見本" loading="lazy" width="420" height="596"><div class="cap">レトロアニメ</div></div>
-      <div class="style"><span class="code">mj</span><img src="assets/img/style/mj.webp" alt="mj の見本" loading="lazy" width="420" height="596"><div class="cap">かわいい系アニメ</div></div>
-    </div>
-    </details>
-  </div>
-</section>
-
-<!-- ===== メルマガ・リクエスト ===== -->
-<section class="block" id="mail">
-  <div class="wrap">
-    <div class="sec-title"><span class="ic c-pink"><svg><use href="#i-heart"/></svg></span><h2>メルマガ・リクエスト</h2><span class="en">REQUEST</span></div>
-    <div class="grid3">
-      <div class="cta mail">
-        <h3>メルマガ登録</h3>
-        <p>メルマガ読者限定のお得なキャンペーンをお知らせします。</p>
-        <p class="muted" style="font-size:.85em">※ 携帯キャリアのアドレスの場合、メールが「迷惑メール」に入ることがあります。届かない場合は<a href="#q-nomail">こちら</a>。</p>
-        <a class="btn sky" href="https://docs.google.com/forms/d/e/1FAIpQLSff_8JDBhhR4v01TJLgXbiaox4jvobafaizHJTGWckNsbKI6Q/viewform" target="_blank" rel="noopener"><svg><use href="#i-mail"/></svg>登録フォームへ</a>
-        <svg class="deco" viewBox="0 0 24 24" style="color:var(--sky)"><use href="#i-mail"/></svg>
-      </div>
-      <div class="cta req">
-        <h3>リクエストフォーム</h3>
-        <ul><li>キャラの制作希望</li><li>特定キャラの出品数を増やしてほしい</li></ul>
-        <p class="muted">受け付けはキャラの指定のみです。衣装・ポーズの細かいご指定や、複雑なご注文はお受けできません。</p>
-        <p class="muted">ご返信はメルマガ登録者様のみとさせていただきます。連続してのリクエストはお控えください。</p>
-        <p class="muted"><b>質問や取引メッセージでのリクエストは、一切受け付けていません。</b>他の連絡に紛れて見落とすおそれがあるため、必ずこのフォームからお送りください。</p>
-        <a class="btn" href="request.html"><svg><use href="#i-heart"/></svg>リクエストする</a>
-        <svg class="deco" viewBox="0 0 24 24" style="color:var(--pink)"><use href="#i-heart"/></svg>
-      </div>
-      <div class="cta list">
-        <h3>制作可能キャラ一覧</h3>
-        <p>これまでに制作したキャラを作品別に検索できます。掲載のないキャラはリクエストしてください。</p>
-        <a class="btn lav" href="list.html"><svg><use href="#i-list"/></svg>キャラ一覧を見る</a>
-        <svg class="deco" viewBox="0 0 24 24" style="color:var(--lav)"><use href="#i-list"/></svg>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== 出品アカウント ===== -->
-<section class="block" id="shops">
-  <div class="wrap">
-    <div class="sec-title"><span class="ic c-sky"><svg><use href="#i-shop"/></svg></span><h2>出品アカウント</h2><span class="en">SHOPS</span></div>
-    <div class="shops">
-      <a class="shop" style="--c:#ff6fa8" href="https://auctions.yahoo.co.jp/sellinglist/7mmAxUxGdHDt7fjyFD2e7cguFGdQu?fixed=0&amp;auccat=26146&amp;b=1&amp;is_postage_mode=1&amp;select=3" target="_blank" rel="noopener"><span class="no">01</span><b>ねこねこショップ</b><small>本館・出品を再開しました</small><span class="open">出品一覧を見る →</span></a>
-      <a class="shop" style="--c:#9a7cff" href="https://auctions.yahoo.co.jp/sellinglist/7iFfpUkBLoLVPfJbYuFg6VSMXQUnH?fixed=0&amp;auccat=26146&amp;b=1" target="_blank" rel="noopener"><span class="no">02</span><b>アンティークshop</b><small>姉妹館・新作を毎日出品</small><span class="open">出品一覧を見る →</span></a>
-      <a class="shop" style="--c:#ffb340" href="https://auctions.yahoo.co.jp/seller/7dEF4CbdxnUD2nix6YmBGjhp82uaZ?fixed=0&amp;auccat=26146&amp;b=1" target="_blank" rel="noopener"><span class="no">03</span><b>ねっぴおーろ</b><small>姉妹館・出品を再開しました</small><span class="open">出品一覧を見る →</span></a>
-      <a class="shop" style="--c:#33c3a4" href="https://auctions.yahoo.co.jp/seller/C4J19aFyyj8Tx7Qv9oh6XeF6JnU6z?fixed=0&amp;auccat=26146&amp;b=1" target="_blank" rel="noopener"><span class="no">04</span><b>ぐるなっしゅ</b><small>姉妹館・出品を再開しました</small><span class="open">出品一覧を見る →</span></a>
-    </div>
-    <p class="muted" style="margin-top:12px">※ 出品が表示されない場合は、ヤフオクの「セーフサーチ」の設定をご確認ください（<a href="#q-safesearch">Q&amp;A</a>）。</p>
-  </div>
-</section>
-
-<!-- ===== 発送・お取引 ===== -->
-<section class="block" id="trade">
-  <div class="wrap">
-    <div class="sec-title"><span class="ic c-sky"><svg><use href="#i-truck"/></svg></span><h2>発送・お取引</h2><span class="en">SHIPPING</span></div>
-    <div class="grid2">
-      <div class="card">
-        <h3>商品と発送方法</h3>
-        <dl class="kv">
-          <dt>商品</dt><dd>A4サイズ・フチなし印刷。落札された商品は再出品しない1点物です（メルマガ特典・お礼のプレゼントとしてお届けする場合を除きます）。</dd>
-          <dt>発送方法</dt><dd>ゆうパケットポスト　全国一律230円（税込）・追跡番号あり</dd>
-          <dt>発送日</dt><dd>朝7時頃までのご決済で、翌日までに発送します（混雑時は遅れる場合があります）</dd>
-          <dt>同梱</dt><dd>別の取引の商品（同じアカウントでも、別のアカウントでも）は、可能な限り同梱して発送します。同梱のご連絡はしておりません。ご了承ください。</dd>
-          <dt>梱包方法</dt><dd>OPP袋＋クリアファイル＋厚紙封筒。品名は「書類」として発送します。</dd>
-        </dl>
-      </div>
-      <div class="card">
-        <h3>お取引について</h3>
-        <ul class="checklist" style="grid-template-columns:1fr">
-          <li>落札後のご挨拶は不要です。そのまま発送します。</li>
-          <li>ご返信はしておりません。こちらからの評価も控えています。</li>
-          <li>メッセージを見落とす場合があります。2日ほど返信がない場合は、再度お送りください。</li>
-          <li><span class="matome">おまとめ取引</span>は、「同じカテゴリー」で「20商品まで」です（ヤフオクの仕様）。</li>
-        </ul>
-      </div>
-    </div>
-    <div class="card" style="margin-top:14px">
-      <h3>購入前にお読みください</h3>
-      <ul class="checklist">
-        <li>モニターにより色味が多少異なって見える場合があります</li>
-        <li>実際の商品には、画像に入っている「sample」「NEKO♥NEKO」の透かし文字と、右上のロゴは入りません</li>
-        <li>AI生成画像のため、不自然な描写が含まれる場合があります</li>
-        <li>フチなし印刷のため、上下左右が多少切れる場合があります</li>
-        <li>モザイク・黒塗りはそのままの状態で発送します</li>
-        <li>データの破損やプリンターの故障により、キャンセルとなる場合があります</li>
-      </ul>
-    </div>
-    <div class="card" id="resale" style="margin-top:14px">
-      <h3><svg width="22" height="22" style="color:var(--mint)"><use href="#i-redo"/></svg>再出品をご希望の場合</h3>
-      <p><span class="mark">再出品できるのは、落札されずに終了した商品のみです。</span>落札された商品は1点物のため、再出品しません。</p>
-      <ol class="steps">
-        <li>取引メッセージまたはメルマガへの返信で、次の<b>3つ</b> をお知らせください（同じ番号の商品があるため、3点すべて必要です）。
-          <div class="need3"><span>① オークションID</span><span>② タイトルの番号</span><span>③ キャラ名</span></div>
-        </li>
-        <li>出品後は、そのまま入札してください。</li>
-      </ol>
-      <div class="where">
-        <p class="where-h"><b>3つの番号は、商品ページに記載があります</b>　再出品の条件は、ページ下部の「商品説明」に記載しています。</p>
-        <div class="shot" role="img" aria-label="ヤフオクの商品ページのイメージ図。上部にタイトルとオークションID、下部の商品説明内「お取引について」に再出品の条件が記載されています">
-          <div class="shot-bar"><span></span><span></span><span></span><em>ヤフオクの商品ページ（イメージ）</em></div>
-          <div class="shot-body">
-            <div class="shot-top">
-              <div class="shot-pic">絵</div>
-              <div class="shot-main">
-                <div class="shot-title"><span class="hl"><i class="pin">③</i>キャラ名</span> 作品名 ☆美少女 高画質 4K A4 ポスター <span class="hl"><i class="pin">②</i>wa 0423200396</span></div>
-                <div class="shot-row"><span>現在の価格</span><b>○○○円</b></div>
-                <div class="shot-row hl"><span><i class="pin">①</i>オークションID</span><b>x1234567890</b></div>
-                <div class="shot-row"><span>終了日時</span><b>○月○日 21時</b></div>
-              </div>
-            </div>
-            <div class="shot-desc">
-              <div class="shot-dh">商品説明（ページ下部）</div>
-              <p class="dim">・・・ここまではランク・料金の説明・・・</p>
-              <p class="sec">■ お取引について</p>
-              <p class="dim">・落札後のごあいさつは不要です。そのまま発送いたします</p>
-              <p class="dim">・ご返信はしておりません</p>
-              <p class="dim">・・・</p>
-              <p class="hl"><i class="pin star">★</i>・再出品は落札がなく終了した商品に限ります。オークションID・タイトルの番号・キャラ名をお知らせください</p>
-              <div class="shot-call">ここに記載があります</div>
-              <p class="dim">・・・以下、購入前の注意事項などが続きます・・・</p>
-            </div>
-          </div>
-        </div>
-        <p class="where-note">※ 図はイメージです。実際のページとは見た目が多少異なります。</p>
-      </div>
-      <div class="calc"><div class="h">メッセージ例</div><div class="b">再出品希望です。<br>オークションID：x1234567890<br>番号：wa 0423200396<br>キャラ名：〇〇</div></div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== Q&A ===== -->
-<section class="block" id="qa">
-  <div class="wrap">
-    <div class="sec-title"><span class="ic c-lav"><svg><use href="#i-q"/></svg></span><h2>よくある質問</h2><span class="en">Q&amp;A</span></div>
-    <div class="talk">
-      <div class="face"><img src="assets/img/sayo_ramen.webp" alt="" loading="lazy"></div>
-      <div class="bubble">Q&amp;Aに記載の内容には個別の返信をしておりません。まずはこちらをご確認ください。</div>
-    </div>
-    <div class="qa-tools">
-      <label class="search"><svg><use href="#i-search"/></svg><input id="qa-search" type="search" placeholder="キーワードで検索（例：届かない、領収書）" autocomplete="off"></label>
-      <div class="tabs" id="qa-tabs">
-        <button class="on" data-cat="all">すべて</button>
-        <button data-cat="ship">発送・配送</button>
-        <button data-cat="pay">落札・お支払い</button>
-        <button data-cat="rank">ランク・印刷</button>
-        <button data-cat="list">出品・リクエスト</button>
-        <button data-cat="trouble">トラブル・その他</button>
-      </div>
-    </div>
-
-    <div id="qa-list">
-      <div class="qa-group" data-cat="ship"><h3><span>発送・配送</span></h3>
-        <details class="qa"><summary><span class="q">Q</span>いつ送ってもらえますか？いつ届きますか？</summary><div class="ans"><span class="a">A</span><div><p>朝7時頃までのご決済で、翌日までに発送します。通常2〜3日で到着します。追跡番号で配送状況を確認できます。</p><p>発送休業日は、<a href="#news">お知らせ</a>に掲載します。</p></div></div></details>
-        <details class="qa"><summary><span class="q">Q</span>追跡番号はありますか？</summary><div class="ans"><span class="a">A</span><div><p>ゆうパケットポストには、追跡番号がついています。取引ナビに自動で表示されますので、ご確認ください。</p></div></div></details>
-        <details class="qa"><summary><span class="q">Q</span>「お問い合わせ番号が見つかりません」と表示されます。</summary><div class="ans"><span class="a">A</span><div><p>他店舗の商品と同梱して発送した場合に表示されることがあります。他店舗の取引に表示された「お問い合わせ番号」もご確認ください。</p><p>1週間経っても届かない場合はご連絡ください。</p></div></div></details>
-        <details class="qa"><summary><span class="q">Q</span>商品が届きません。</summary><div class="ans"><span class="a">A</span><div><p>他店舗の商品と同梱されていないかご確認ください。同梱されていない場合は再送しますので、ご連絡ください。</p></div></div></details>
-        <details class="qa"><summary><span class="q">Q</span>梱包や発送方法は変えられますか？</summary><div class="ans"><span class="a">A</span><div><p>お受けしておりません。すべてOPP袋＋クリアファイル＋厚紙封筒に入れ、ゆうパケットポストで発送します。</p></div></div></details>
-        <details class="qa"><summary><span class="q">Q</span>別々に落札した商品を同梱できますか？送料はどうなりますか？</summary><div class="ans"><span class="a">A</span><div><p>原則として同梱して発送しています。お支払い済みの送料は返金できません（現金の同封もいたしません）。ご了承ください。</p></div></div></details>
-        <details class="qa"><summary><span class="q">Q</span>届け先の住所を変更したい。</summary><div class="ans"><span class="a">A</span><div><p>匿名取引のため、こちらでは住所などを一切確認できません。落札者様ご自身でヤフオクの設定を変更してください。</p></div></div></details>
-      </div>
-
-      <div class="qa-group" data-cat="pay"><h3><span>落札・お支払い</span></h3>
-        <details class="qa"><summary><span class="q">Q</span>他の商品も購入したいため、支払いを後にできますか？まとめ取引はできますか？</summary><div class="ans"><span class="a">A</span><div><p>可能です。<b>72時間以内・同じカテゴリー・20件まで</b> <span class="matome">おまとめ取引</span>ができます（成人向けは成人向け同士）。送料は1件230円のため、最大4,370円の節約になります。</p><p>詳しい条件は<a href="https://support.yahoo-net.jp/PccAuctions/s/article/H000008942" target="_blank" rel="noopener">ヤフオクのヘルプ</a> をご覧ください。</p></div></div></details>
-        <details class="qa"><summary><span class="q">Q</span>決済期限が過ぎてしまいました。</summary><div class="ans"><span class="a">A</span><div><p>落札者都合で削除し、いたずら入札とみなしてブラックリストに登録します。取引の継続を希望される場合は、すぐに取引メッセージをお送りください。</p><p>期限までにお支払いできないと分かった場合は、<b>期限の前に</b>ご連絡いただければ、取り置き（一旦キャンセルし、後日再出品）が可能です。</p></div></div></details>
-        <details class="qa"><summary><span class="q">Q</span>誤って入札しました。取り消せますか？</summary><div class="ans"><span class="a">A</span><div><p>オークション終了前であれば入札を取り消します。終了後は落札者都合での取引中止となります。</p></div></div></details>
-        <details class="qa"><summary><span class="q">Q</span>評価はしないでほしい。</summary><div class="ans"><span class="a">A</span><div><p>同様のご希望が多いため、こちらからは評価しておりません。評価をご希望の方は取引メッセージをお送りください。</p></div></div></details>
-        <details class="qa"><summary><span class="q">Q</span>領収書はもらえますか？</summary><div class="ans"><span class="a">A</span><div><p>発行しておりません。Yahoo!簡単決済の利用明細（支払明細画面）が領収書の代わりになりますので、ご利用ください。</p></div></div></details>
-        <details class="qa"><summary><span class="q">Q</span>取引メッセージは読んでいますか？</summary><div class="ans"><span class="a">A</span><div><p>「やることリスト」に表示されるものは確認しています。ただし件数が多い場合、表示されないことがあるようです。お手数ですが、再送いただくか、メルマガへの返信でお知らせください。</p></div></div></details>
-      </div>
-
-      <div class="qa-group" data-cat="rank"><h3><span>ランク・印刷</span></h3>
-        <details class="qa"><summary><span class="q">Q</span>BランクとAランクの違いは？</summary><div class="ans"><span class="a">A</span><div><p>Aランクは、画像を4倍に拡大して高画質化しています。解像度は約1224×1736px → 約4896×6944px、データ容量は 約2.6MB → 約13MB になります。詳しくは<a href="#rank">ランクと料金</a>をご覧ください。</p></div></div></details>
-        <details class="qa"><summary><span class="q">Q</span>SSランクの印刷にはどれくらい時間がかかりますか？</summary><div class="ans"><span class="a">A</span><div><p>通常ランクの約8倍の時間をかけて印刷しています。</p></div></div></details>
-        <details class="qa"><summary><span class="q">Q</span>ランクを下げる（ダウングレード）ことはできますか？</summary><div class="ans"><span class="a">A</span><div><p>取引メッセージをいただければ対応します（A→B、S→A または B）。金額は変わりません。ご了承ください。</p></div></div></details>
-        <details class="qa"><summary><span class="q">Q</span>枠ありで印刷できますか？</summary><div class="ans"><span class="a">A</span><div><p>はい。落札したあとに <code class="msg">枠あり</code> とメッセージをお送りください。まとめ取引の場合は、取引内のすべての商品が枠ありになります。</p></div></div></details>
-        <details class="qa"><summary><span class="q">Q</span>印刷物の代わりにデータで受け取れますか？</summary><div class="ans"><span class="a">A</span><div><p>Aランク以上は、印刷物の代わりにPNGデータでお渡しできます。送料（230円）は変更できないため、通常どおりかかります。詳しくは<a href="#data">データで受けとる</a>をご覧ください。</p></div></div></details>
-      </div>
-
-      <div class="qa-group" data-cat="list"><h3><span>出品・リクエスト</span></h3>
-        <details class="qa"><summary><span class="q">Q</span>リクエストはできますか？</summary><div class="ans"><span class="a">A</span><div><p><a href="#mail">リクエストフォーム</a>で受け付けています。受け付けはキャラの指定のみで、細かいご要望はお受けできません。ご了承ください。</p><p>質問や取引メッセージでのリクエストは、見落としてしまうため、一切受け付けていません。必ずフォームから送ってください。</p></div></div></details>
-        <details class="qa"><summary><span class="q">Q</span>リクエストして落札しなかったら、ブラックリストに入りますか？</summary><div class="ans"><span class="a">A</span><div><p>そのようなことはありません。ただし、リクエスト商品は制作に手間がかかるため、落札いただけると大変励みになります。</p></div></div></details>
-        <details class="qa"><summary><span class="q">Q</span>再出品をお願いしたい。</summary><div class="ans"><span class="a">A</span><div><p>再出品できるのは、落札されずに終了した商品のみです。オークションID・タイトルの番号・キャラ名を教えてください。落札された商品は、もう出品しないので、お気に入りの絵は、即決がおすすめです。</p><p><a href="#resale">図で確認する（商品ページの記載位置）</a></p></div></div></details>
-        <details class="qa"><summary><span class="q">Q</span>支払いの都合で取り置きできますか？</summary><div class="ans"><span class="a">A</span><div><p>可能です。状況に応じて、取引メッセージまたはメルマガへの返信でご連絡ください。</p><ul><li><b>未落札の商品</b>：タイトルの番号と、再出品を希望する時期をお知らせください。</li><li><b>落札後、期限までにお支払いできない場合</b>：<b>期限の前に</b>ご連絡ください。一旦取引をキャンセルし、ご希望の時期に再出品します。</li></ul></div></div></details>
-        <details class="qa"><summary><span class="q">Q</span>落札された商品に似た画像を出品してほしい。</summary><div class="ans"><span class="a">A</span><div><p>申し訳ありませんが、お受けしておりません。落札者様への配慮から、類似商品のご要望はお断りしています（今後、似た商品を出品する場合はあります）。</p></div></div></details>
-        <details class="qa"><summary><span class="q">Q</span>出品が100件ないのはなぜですか？</summary><div class="ans"><span class="a">A</span><div><p>100件出品していますが、即決で売れた分が減るため、100件に満たないことがあります（例：100件出品 → 3件即決 → 97件）。</p></div></div></details>
-        <details class="qa"><summary><span class="q">Q</span>画像と商品タイトルが違います。どちらが届きますか？</summary><div class="ans"><span class="a">A</span><div><p>申し訳ありません。画像の商品をお届けします。</p></div></div></details>
-        <details class="qa"><summary><span class="q">Q</span>同じ商品が出品されていませんか？</summary><div class="ans"><span class="a">A</span><div><p>大変申し訳ありません。同じ商品を落札され、返金をご希望の方は取引メッセージをお送りください。</p></div></div></details>
-        <details class="qa" id="q-safesearch"><summary><span class="q">Q</span>出品一覧を見ても、商品が0件です。</summary><div class="ans"><span class="a">A</span><div><p>ヤフオクの「セーフサーチ」が「中」の場合、成人向け商品は表示されません。「弱」に変更してください。</p><ul><li><a href="https://support.yahoo-net.jp/PccSearch/s/article/H000007973" target="_blank" rel="noopener">セーフサーチについて（ヤフオクのヘルプ）</a></li><li><a href="https://support.yahoo-net.jp/PccSearch/s/article/H000007977" target="_blank" rel="noopener">設定のしかた</a></li><li><a href="https://search.yahoo.co.jp/search/preferences?pref_done=https%3A%2F%2Fsearch.yahoo.co.jp%2F" target="_blank" rel="noopener">セーフサーチ設定画面</a></li></ul></div></div></details>
-      </div>
-
-      <div class="qa-group" data-cat="trouble"><h3><span>トラブル・その他</span></h3>
-        <details class="qa" id="q-nomail"><summary><span class="q">Q</span>メルマガが届きません。</summary><div class="ans"><span class="a">A</span><div><p>携帯キャリア（ドコモ・au・ソフトバンクなど）や Yahoo!メールのアドレスの場合、メルマガが「迷惑メール」に入ったり、届かなかったりすることがあります。次の方法をお試しください。</p><p>① 「迷惑メール」フォルダを確認する（Gmailは「プロモーション」も）。見つかった場合は「迷惑メールではない」に設定してください。</p><p>② 携帯会社の「迷惑メール設定」で、登録後に届く確認メールの<b>差出人のアドレス</b> を、「受信を許可」に入れる。「指定受信」を設定している場合は、この操作が必要です。</p><p>③ それでも届かない場合は、Gmailなど別のアドレスで再度ご登録ください。</p></div></div></details>
-        <details class="qa"><summary><span class="q">Q</span>折れ曲がっていた・汚れていた。</summary><div class="ans"><span class="a">A</span><div><p>通常は郵便局の補償対象ですが、成人向け作品は郵便局への申請が難しいため、取引メッセージでご連絡ください。汚れの場合も同様です。</p></div></div></details>
-        <details class="qa"><summary><span class="q">Q</span>イラストを修正してもらえますか？</summary><div class="ans"><span class="a">A</span><div><p>修正はお受けしておりません。掲載画像のまま発送します。</p></div></div></details>
-      </div>
-      <p class="qa-empty" id="qa-empty">該当する項目がありません。別のキーワードで検索するか、取引メッセージでお問い合わせください。</p>
-    </div>
-    <p class="muted" style="margin-top:14px;text-align:center">その他ご不明な点は、お気軽にメッセージでお問い合わせください。</p>
-  </div>
-</section>
-
-</main>
-
-<footer>
-  <div class="wrap">
-    <div class="fbear"><img src="assets/img/sayo_bear.webp" alt="" loading="lazy"></div>
-    <div class="flogo"><svg viewBox="0 0 300 64" role="img" aria-label="ねこねこショップ☆"><use href="#logo-bar"/></svg></div>
-    <nav><a href="#news">お知らせ</a><a href="#rank">ランク</a><a href="#campaign">おまとめ特典</a><a href="#style">画風</a><a href="#qa">Q&amp;A</a><a href="list.html">制作可能キャラ</a></nav>
-    <p>ブックマークしておくと便利です。<br>成人向けの作品をふくみます。</p>
-  </div>
-</footer>
-
-<a class="totop" id="totop" href="#top" aria-label="ページの先頭へ"><svg><use href="#i-top"/></svg></a>
-
-<script src="assets/site.js"></script>
-</body>
-</html>
+<div class="wall" aria-hidden="true"><div class="row"><img src="assets/img/style/ni.webp" alt="" width="420" height="596"><img src="assets/img/style/re.webp" alt="" width="420" height="596"><img src="assets/img/style/vs.webp" alt="" width="420" height="596"><img src="assets/img/style/bo.webp" alt="" width="420" height="596"><img src="assets/img/style/me.webp" alt="" width="420" height="596"><img src="assets/img/style/dr.webp" alt="" width="420" height="596"><img src="assets/img/style/wa.webp" alt="" width="420" height="596"><img src="assets/img/style/ni.webp" alt="" width="420" height="596"><img src="assets/img/style/re.webp" alt="" width="420" height="596"><img src="assets/img/style/vs.webp" alt="" width="420" height="596"><img src="assets/img/style/bo.webp" alt="" width="420" height="596"><img src="assets/img/style/me.webp" alt="" width="420" height="596"><img src="assets/img/style/dr.webp" alt="" width="420" height="596"><img src="assets/img/style/wa.webp" alt="" width="420" height="596"></div><div class="row r"><img src="assets/img/style/va.webp" alt="" width="420" height="596"><img src="assets/img/style/om.webp" alt="" width="420" height="596"><img src="assets/img/style/ik.webp" alt="" width="420" height="596"><img src="assets/img/style/ri.webp" alt="" width="420" height="596"><img src="assets/img/style/bs.webp" alt="" width="420" height="596"><img src="assets/img/style/dm.webp" alt="" width="420" height="596"><img src="assets/img/style/mj.webp" alt="" width="420" height="596"><img src="assets/img/style/va.webp" alt="" width="420" height="596"><img src="assets/img/style/om.webp" alt="" width="420" height="596"><img src="assets/img/style/ik.webp" alt="" width="420" height="596"><img src="assets/img/style/ri.webp" alt="" width="420" height="596"><img src="assets/img/style/bs.webp" alt="" width="420" height="596"><img src="assets/img/style/dm.webp" alt="" width="420" height="596"><img src="assets/img/style/mj.webp" alt="" width="420" height="596"></div></div>
+<div class="in"><svg class="logo" viewBox="0 0 640 230" role="img" aria-label="ねこねこショップ☆"><use href="#logo-big"/></svg>
+<h1>推しを、A4ポスターで。</h1>
+<form class="find" action="list.html"><input name="q" aria-label="キャラ名・作品名" placeholder="キャラ名・作品名"><button class="btn">探す</button></form>
+<small>作れるキャラは1,800名以上</small></div></section>
+<div class="tick"><div class="w"><span id="tk">12/30〜1/2は発送をお休みします。1/3から順に発送します。</span> <a href="guide.html#news">お知らせ一覧</a></div></div>
+<section class="sy" id="sayo"><div class="w two"><div class="mv"><video id="mv" autoplay muted loop playsinline controls preload="metadata" aria-label="看板娘さよの動画"></video></div>
+<div><h2>看板猫…ではなく、看板娘のさよです</h2><p>今日はどのさよに会えるかな？<br>来るたびに、ちがう動画でお出迎えします。</p><button class="btn" type="button" id="next">次のさよに会う</button><p class="cnt" id="cnt" aria-live="polite"></p></div></div></section>
+<section id="shops"><div class="w"><h2>好きな絵柄から選ぶ</h2><div class="shops"><a class="shop" style="--c:#ff5f9e" href="https://auctions.yahoo.co.jp/sellinglist/7mmAxUxGdHDt7fjyFD2e7cguFGdQu?fixed=0&amp;auccat=26146&amp;b=1&amp;is_postage_mode=1&amp;select=3" target="_blank" rel="noopener"><img src="assets/img/style/wa.webp" alt="ねこねこショップの絵柄の見本" width="420" height="596"><span class="cap"><b>現代アニメ</b><small>ねこねこショップ</small><i>出品中を見る</i></span></a><a class="shop" style="--c:#9a7cff" href="https://auctions.yahoo.co.jp/sellinglist/7iFfpUkBLoLVPfJbYuFg6VSMXQUnH?fixed=0&amp;auccat=26146&amp;b=1" target="_blank" rel="noopener"><img src="assets/img/style/om.webp" alt="アンティークshopの絵柄の見本" width="420" height="596"><span class="cap"><b>大人っぽいアニメ</b><small>アンティークshop</small><i>出品中を見る</i></span></a><a class="shop" style="--c:#ffd23f" href="https://auctions.yahoo.co.jp/seller/7dEF4CbdxnUD2nix6YmBGjhp82uaZ?fixed=0&amp;auccat=26146&amp;b=1" target="_blank" rel="noopener"><img src="assets/img/style/dm.webp" alt="ねっぴおーろの絵柄の見本" width="420" height="596"><span class="cap"><b>90〜2000年代アニメ風</b><small>ねっぴおーろ</small><i>出品中を見る</i></span></a><a class="shop" style="--c:#33c3a4" href="https://auctions.yahoo.co.jp/seller/C4J19aFyyj8Tx7Qv9oh6XeF6JnU6z?fixed=0&amp;auccat=26146&amp;b=1" target="_blank" rel="noopener"><img src="assets/img/style/vs.webp" alt="ぐるなっしゅの絵柄の見本" width="420" height="596"><span class="cap"><b>つや有り・グラマラス</b><small>ぐるなっしゅ</small><i>出品中を見る</i></span></a></div></div></section>
+<section class="q" id="rank"><div class="w"><h2>左右に動かすと、違いが見えます</h2><div class="two">
+<div><div class="ba" id="ba"><img src="assets/img/q_print_std.webp" alt="標準の設定で印刷したイメージ"><img src="assets/img/q_print_ss.webp" alt="最高画質で印刷したイメージ"><span class="l">B〜S</span><span class="rr">SS</span><input type="range" min="0" max="100" value="50" aria-label="画質の比較" oninput="this.parentNode.style.setProperty('--x',this.value+'%')"></div><p style="font-size:14px">印刷設定の違いを示すイメージです。</p></div>
+<ul class="rk"><li><b>B</b><span>通常印刷</span><em>〜1,199円</em></li><li><b>A</b><span>4倍に高画質化</span><em>1,200円〜</em></li><li><b>S</b><span>4倍＋光沢紙</span><em>即決</em></li><li><b>SS</b><span>8倍＋最高画質＋光沢紙</span><em>即決＋500円</em></li></ul></div></div></section>
+<section id="voice"><div class="w"><h2>届いた方の声</h2><p>ヤフオクの評価コメントから（原文のまま・一部省略）</p></div>
+<div class="vo" aria-label="お客様の声"><div><p>実物は艶があってとても綺麗なので感激しました。</p><p>非常にクオリティが高くキャラのイメージもそのままでとても好きです。</p><p>クリアファイルに入った丁寧な配送ありがとうございました。</p><p>今、中を開けて確認しましたが…良い仕上がりですね。気に入ってしまいました。</p><p>本日無事届きました！最高でした。</p><p>女ですが、とても美しいイラストで思わず購入させて頂きました</p><p>実物は艶があってとても綺麗なので感激しました。</p><p>非常にクオリティが高くキャラのイメージもそのままでとても好きです。</p><p>クリアファイルに入った丁寧な配送ありがとうございました。</p><p>今、中を開けて確認しましたが…良い仕上がりですね。気に入ってしまいました。</p><p>本日無事届きました！最高でした。</p><p>女ですが、とても美しいイラストで思わず購入させて頂きました</p></div></div></section>
+<section class="b" id="campaign"><div class="w"><h2>10枚まとめると、無料でランクUP</h2><div class="sim">
+<label>Bの枚数<input id="sb" type="range" min="0" max="20" value="7"><output id="ob"></output></label><label>Sの枚数<input id="ss" type="range" min="0" max="20" value="0"><output id="os"></output></label>
+<div class="tiles" id="tiles" aria-hidden="true"></div><p class="res" id="res" aria-live="polite"></p></div><p><a href="guide.html#campaign">他店舗との合算など、くわしい条件</a></p></div></section>
+<section class="m" id="mail"><div class="w two"><div><h2>次の限定特典を、メールで受け取る</h2><p>11月のブラックフライデーは、落札商品がすべて1ランクUP（追加料金なし）でした。こうした期間限定の特典は、メルマガ登録者さまだけにお届けしています。</p><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSff_8JDBhhR4v01TJLgXbiaox4jvobafaizHJTGWckNsbKI6Q/viewform" target="_blank" rel="noopener">無料で登録する</a><p style="font-size:15px">入力はメールアドレスだけ。いつでも停止できます。</p></div><div class="pic"><img id="sayoimg" src="assets/img/sayo_hello.webp" alt="看板娘のさよ" width="719" height="1020"></div></div></section>
+<section class="h" id="help"><div class="w"><h2>困ったとき</h2><nav class="help"><a href="guide.html#trade">発送・お取引</a><a href="guide.html#qa">よくある質問</a><a href="guide.html#upgrade">有料ランクアップ</a><a href="request.html">キャラをリクエスト</a><a href="guide.html#resale">再出品の希望</a><a href="guide.html#report">モザイクの付け忘れを報告</a></nav></div></section>
+<nav class="bar" aria-label="よく使う項目"><a href="list.html">キャラ検索</a><a href="#shops">出品中</a><a href="#campaign">特典</a><a href="#mail">無料登録</a></nav>
+<script>
+const $=i=>document.getElementById(i);let last=[];
+function sim(e){let b=+$('sb').value,s=+$('ss').value;if(b+s>20){if(e&&e.target.id=='ss')$('sb').value=b=20-s;else $('ss').value=s=20-b}
+$('ob').textContent=b+'枚';$('os').textContent=s+'枚';const t=b+s,rb=t>=10?'A':'B',rs=s>=10?'SS':'S',a=[...Array(b).fill(rb),...Array(s).fill(rs)];
+$('tiles').innerHTML=a.map((r,i)=>`<i class="${r}${last[i]!==r&&(r=='A'||r=='SS')?' up':''}">${r}</i>`).join('');last=a;
+$('res').textContent=t==0?'枚数を動かしてください':t<10?`あと${10-t}枚で、${b?'BがすべてAに':'SがすべてSSに'}`:[b?`B${b}枚がすべてAに`:'',s>=10?`S${s}枚がすべてSSに`:''].filter(Boolean).join('、')+'。追加料金なし'}
+$('sb').oninput=$('ss').oninput=sim;sim();
+if(new Date()>=new Date('2027-01-03T00:00:00+09:00'))$('tk').textContent='朝7時ごろまでのご決済は、翌日までに発送します（遅れる場合があります）。';
+// 季節で背景の色を変える（春・夏・秋・冬）
+const mo=new Date().getMonth()+1;document.documentElement.style.setProperty('--hero',mo>=3&&mo<=5?'#5a1a4a':mo>=6&&mo<=8?'#063f5e':mo>=9&&mo<=11?'#512016':'#211d4d');
+// さよの動画：増やしたら MV の数字だけ変える
+const MV=7,VB='https://nekonekoshop.github.io/assets/video/sayo_mv';let cur=1+Math.floor(Math.random()*MV);
+function mv(n,play){cur=n;try{localStorage.sayo=n}catch(e){}const v=$('mv');v.poster=VB+n+'_poster.jpg';v.src=VB+n+'.mp4';$('cnt').textContent='ただいま '+n+'本目（全'+MV+'本）。音は動画のボタンで出せます';if(play)v.play().catch(()=>{})}
+try{if(+localStorage.sayo===cur)cur=cur%MV+1}catch(e){}
+mv(cur);$('next').onclick=()=>mv(cur%MV+1,true);
+const p=['hello','ramen','bear','angel','conbini'];$('sayoimg').src='assets/img/sayo_'+p[new Date().getDate()%p.length]+'.webp';
+</script></body></html>
