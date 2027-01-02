@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
-<script>/* 昔のリンク（#qa など）は、くわしい案内へ送る */(function(){var h=location.hash.slice(1);if(h&&!/^(top|sayo|shops|rank|voice|campaign|mail|help)$/.test(h))location.replace('guide.html'+location.search+'#'+h)})();</script>
+<script>/* 昔のリンク（#qa など）は、くわしい案内へ送る */(function(){var h=location.hash.slice(1);if(h&&!/^(top|sayo|news|shops|rank|voice|campaign|mail|help)$/.test(h))location.replace('guide.html'+location.search+'#'+h)})();</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-HG3246N7RH"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -39,6 +39,8 @@ section{padding:64px 0;position:relative}p{margin:12px 0}
 .tick{background:var(--sun);font-weight:700;font-size:14.5px;padding:10px 0;border-bottom:3px solid var(--navy)}.tick a{white-space:nowrap}
 /* sayo */
 .sy{background:#b9a5ff}.sy .two{margin-top:0;grid-template-columns:330px 1fr;gap:48px}.mv{border:4px solid var(--navy);border-radius:22px;overflow:hidden;transform:rotate(-2deg);background:var(--navy);width:100%;margin:auto}.mv video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover}.sy p{font-weight:700;font-size:17.5px}.sy .cnt{font-size:14.5px}
+/* news */
+.nw{background:#fff4cc;padding:48px 0}.nw ul{list-style:none;margin:18px 0 0;padding:0}.nw li{display:grid;grid-template-columns:62px 1fr;gap:10px;padding:13px 0;border-bottom:2px solid var(--navy)}.nw time{font-weight:800}.nw li a{font-weight:800}.nw .new{display:inline-block;margin-right:8px;padding:0 9px;border-radius:7px;background:var(--pinkd);color:#fff;font-size:12.5px;font-weight:800}.nw p{margin:18px 0 0;font-weight:800}
 /* shops */
 .shops{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:26px}
 .shop{position:relative;border-radius:18px;overflow:hidden;border:3px solid var(--navy);text-decoration:none;background:var(--c)}
@@ -46,8 +48,9 @@ section{padding:64px 0;position:relative}p{margin:12px 0}
 .cap{position:relative;display:block;padding:12px 14px 14px;background:var(--c)}.cap b,.cap small{display:block;line-height:1.4}.cap small{font-size:13.5px}.cap i{font-style:normal;font-weight:800;text-decoration:underline;font-size:14.5px}
 /* quality */
 .q{background:var(--sky)}.two{display:grid;grid-template-columns:1.1fr 1fr;gap:34px;align-items:center;margin-top:24px}
-.ba{position:relative;border:3px solid var(--navy);border-radius:18px;overflow:hidden;aspect-ratio:584/352;--x:50%}
-.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.ba img+img{clip-path:inset(0 0 0 var(--x))}
+.ba{position:relative;border:3px solid var(--navy);border-radius:18px;overflow:hidden;aspect-ratio:386/264;--x:50%}
+.bt{display:flex;gap:8px;margin-bottom:12px}.bt button{flex:1;min-height:46px;padding:6px 4px;border:3px solid var(--navy);border-radius:12px;background:#fff;color:var(--navy);font:800 15px/1.2 "M PLUS Rounded 1c","Meiryo",sans-serif;cursor:pointer}.bt button[aria-pressed=true]{background:var(--navy);color:#fff}
+.ba img{position:absolute;left:-4%;top:-4%;width:108%;height:108%;max-width:none;object-fit:cover}.ba img+img{clip-path:inset(0 0 0 calc((var(--x) + 4%)/1.08))}
 .ba::after{content:"";position:absolute;top:0;bottom:0;left:var(--x);width:4px;margin-left:-2px;background:#fff}
 .ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:2;margin:0}
 .ba:focus-within{outline:4px solid var(--navy);outline-offset:3px}
@@ -158,12 +161,25 @@ section{padding:64px 0;position:relative}p{margin:12px 0}
 <h1>推しを、A4ポスターで。</h1>
 <form class="find" action="list.html"><input name="q" aria-label="キャラ名・作品名" placeholder="キャラ名・作品名"><button class="btn">探す</button></form>
 <small>作れるキャラは1,800名以上</small></div></section>
-<div class="tick"><div class="w"><span id="tk">12/30〜1/2は発送をお休みします。1/3から順に発送します。</span> <a href="guide.html#news">お知らせ一覧</a></div></div>
+<div class="tick"><div class="w"><span id="tk">12/30〜1/2は発送をお休みします。1/3から順に発送します。</span> <a href="#news">お知らせを見る</a></div></div>
 <section class="sy" id="sayo"><div class="w two"><div class="mv"><video id="mv" autoplay muted loop playsinline controls preload="metadata" aria-label="看板娘さよの動画"></video></div>
 <div><h2>看板猫…ではなく、看板娘のさよです</h2><p>今日はどのさよに会えるかな？<br>来るたびに、ちがう動画でお出迎えします。</p><button class="btn" type="button" id="next">次のさよに会う</button><p class="cnt" id="cnt" aria-live="polite"></p></div></div></section>
+<section class="nw" id="news"><div class="w"><h2>お知らせ</h2>
+<!-- guide.html のお知らせの上から4件を自動で表示する。追加は guide.html だけでよい（下の4件は読み込めないときの予備） -->
+<ul id="nl">
+<li><time>12/28</time><div><span class="new">NEW</span><a href="#shops">本館の出品を再開しました</a>　全4店舗で出品しています</div></li>
+<li><time>12/22</time><div><a href="guide.html#xmas">クリスマス特典（12/24〜27）は、終了しました</a>　メルマガ登録者さま限定の特典でした</div></li>
+<li><time>12/22</time><div><span class="new">NEW</span><a href="list.html#g-NEW">制作可能キャラに14名を追加しました</a>　ひきこまり吸血姫の悶々・魔法のステージファンシーララ・カードキャプターさくら・ラブプラス ほか</div></li>
+<li><time>12/19</time><div><span class="new">NEW</span><a href="list.html#g-NEW">作れるキャラが6人増えました</a>　Fate・エヴァンゲリオン・プリキュア・ようこそ実力至上主義の教室へ ほか</div></li>
+</ul><p><a href="guide.html#news">過去のお知らせも見る</a></p></div></section>
 <section id="shops"><div class="w"><h2>好きな絵柄から選ぶ</h2><div class="shops"><a class="shop" style="--c:#ff5f9e" href="https://auctions.yahoo.co.jp/sellinglist/7mmAxUxGdHDt7fjyFD2e7cguFGdQu?fixed=0&amp;auccat=26146&amp;b=1&amp;is_postage_mode=1&amp;select=3" target="_blank" rel="noopener"><img src="assets/img/style/wa.webp" alt="ねこねこショップの絵柄の見本" width="420" height="596"><span class="cap"><b>現代アニメ</b><small>ねこねこショップ</small><i>出品中を見る</i></span></a><a class="shop" style="--c:#9a7cff" href="https://auctions.yahoo.co.jp/sellinglist/7iFfpUkBLoLVPfJbYuFg6VSMXQUnH?fixed=0&amp;auccat=26146&amp;b=1" target="_blank" rel="noopener"><img src="assets/img/style/om.webp" alt="アンティークshopの絵柄の見本" width="420" height="596"><span class="cap"><b>大人っぽいアニメ</b><small>アンティークshop</small><i>出品中を見る</i></span></a><a class="shop" style="--c:#ffd23f" href="https://auctions.yahoo.co.jp/seller/7dEF4CbdxnUD2nix6YmBGjhp82uaZ?fixed=0&amp;auccat=26146&amp;b=1" target="_blank" rel="noopener"><img src="assets/img/style/dm.webp" alt="ねっぴおーろの絵柄の見本" width="420" height="596"><span class="cap"><b>90〜2000年代アニメ風</b><small>ねっぴおーろ</small><i>出品中を見る</i></span></a><a class="shop" style="--c:#33c3a4" href="https://auctions.yahoo.co.jp/seller/C4J19aFyyj8Tx7Qv9oh6XeF6JnU6z?fixed=0&amp;auccat=26146&amp;b=1" target="_blank" rel="noopener"><img src="assets/img/style/vs.webp" alt="ぐるなっしゅの絵柄の見本" width="420" height="596"><span class="cap"><b>つや有り・グラマラス</b><small>ぐるなっしゅ</small><i>出品中を見る</i></span></a></div></div></section>
 <section class="q" id="rank"><div class="w"><h2>左右に動かすと、違いが見えます</h2><div class="two">
-<div><div class="ba" id="ba"><img src="assets/img/q_print_std.webp" alt="標準の設定で印刷したイメージ"><img src="assets/img/q_print_ss.webp" alt="最高画質で印刷したイメージ"><span class="l">B〜S</span><span class="rr">SS</span><input type="range" min="0" max="100" value="50" aria-label="画質の比較" oninput="this.parentNode.style.setProperty('--x',this.value+'%')"></div><p style="font-size:14px">印刷設定の違いを示すイメージです。</p></div>
+<div><div class="bt" role="group" aria-label="比べるランク"><button type="button" data-l="b" data-r="as" aria-pressed="true">BとA・S</button><button type="button" data-l="as" data-r="ss" aria-pressed="false">A・SとSS</button><button type="button" data-l="b" data-r="ss" aria-pressed="false">BとSS</button></div>
+<div class="ba" id="ba"><img src="assets/img/q_data_b.webp" alt="Bの画質を拡大したイメージ"><img src="assets/img/q_data_as.webp" alt="A・Sの画質を拡大したイメージ"><span class="l">B</span><span class="rr">A・S</span><input type="range" min="0" max="100" value="50" aria-label="画質の比較" oninput="this.parentNode.style.setProperty('--x',this.value+'%')"></div>
+<p style="font-size:14px">瞳の光を約60倍に拡大した、データの細かさのイメージです。AとSは同じ細かさで、Sは光沢紙に印刷します。SSは、印刷にも約8倍の時間をかけます。</p>
+<script>(function(){var n={b:'B',as:'A・S',ss:'SS'},ba=document.getElementById('ba'),im=ba.querySelectorAll('img'),bs=document.querySelectorAll('.bt button');
+function set(i,k,c){i.src='assets/img/q_data_'+k+'.webp';i.alt=n[k]+'の画質を拡大したイメージ';ba.querySelector(c).textContent=n[k]}
+bs.forEach(function(b){b.onclick=function(){bs.forEach(function(o){o.setAttribute('aria-pressed',o===b)});set(im[0],b.dataset.l,'.l');set(im[1],b.dataset.r,'.rr')}})})();</script></div>
 <ul class="rk"><li><b>B</b><span>通常印刷</span><em>〜1,199円</em></li><li><b>A</b><span>4倍に高画質化</span><em>1,200円〜</em></li><li><b>S</b><span>4倍＋光沢紙</span><em>即決</em></li><li><b>SS</b><span>8倍＋最高画質＋光沢紙</span><em>即決＋500円</em></li></ul></div></div></section>
 <section id="voice"><div class="w"><h2>届いた方の声</h2><p>ヤフオクの評価コメントから（原文のまま・一部省略）</p></div>
 <div class="vo" aria-label="お客様の声"><div><p>実物は艶があってとても綺麗なので感激しました。</p><p>非常にクオリティが高くキャラのイメージもそのままでとても好きです。</p><p>クリアファイルに入った丁寧な配送ありがとうございました。</p><p>今、中を開けて確認しましたが…良い仕上がりですね。気に入ってしまいました。</p><p>本日無事届きました！最高でした。</p><p>女ですが、とても美しいイラストで思わず購入させて頂きました</p><p>実物は艶があってとても綺麗なので感激しました。</p><p>非常にクオリティが高くキャラのイメージもそのままでとても好きです。</p><p>クリアファイルに入った丁寧な配送ありがとうございました。</p><p>今、中を開けて確認しましたが…良い仕上がりですね。気に入ってしまいました。</p><p>本日無事届きました！最高でした。</p><p>女ですが、とても美しいイラストで思わず購入させて頂きました</p></div></div></section>
@@ -180,6 +196,7 @@ $('ob').textContent=b+'枚';$('os').textContent=s+'枚';const t=b+s,rb=t>=10?'A'
 $('tiles').innerHTML=a.map((r,i)=>`<i class="${r}${last[i]!==r&&(r=='A'||r=='SS')?' up':''}">${r}</i>`).join('');last=a;
 $('res').textContent=t==0?'枚数を動かしてください':t<10?`あと${10-t}枚で、${b?'BがすべてAに':'SがすべてSSに'}`:[b?`B${b}枚がすべてAに`:'',s>=10?`S${s}枚がすべてSSに`:''].filter(Boolean).join('、')+'。追加料金なし'}
 $('sb').oninput=$('ss').oninput=sim;sim();
+fetch('guide.html').then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){var l=[].slice.call(new DOMParser().parseFromString(t,'text/html').querySelectorAll('#news ul.news > li'),0,4);if(!l.length)return;$('nl').innerHTML=l.map(function(x){x.querySelectorAll('a[href^="#"]').forEach(function(a){var h=a.getAttribute('href');if(h!=='#shops')a.setAttribute('href','guide.html'+h)});return x.outerHTML}).join('')}).catch(function(){});
 if(new Date()>=new Date('2027-01-03T00:00:00+09:00'))$('tk').textContent='朝7時ごろまでのご決済は、翌日までに発送します（遅れる場合があります）。';
 // 季節で背景の色を変える（春・夏・秋・冬）
 const mo=new Date().getMonth()+1;document.documentElement.style.setProperty('--hero',mo>=3&&mo<=5?'#5a1a4a':mo>=6&&mo<=8?'#063f5e':mo>=9&&mo<=11?'#512016':'#211d4d');
